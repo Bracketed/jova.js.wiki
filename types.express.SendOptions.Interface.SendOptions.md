@@ -18,7 +18,7 @@ Disabling this will not send Accept-Ranges and ignore the contents of the Range 
 
 #### Defined in
 
-[types/express/SendOptions.ts:6](https://github.com/Bracketed/jova.js/blob/7bac1426f2692b33de9a03b3b004d926714c477f/src/types/express/SendOptions.ts#L6)
+[types/express/SendOptions.ts:6](https://github.com/Bracketed/jova.js/blob/328a37360cd4d603ac50493c5045b79b20739725/src/types/express/SendOptions.ts#L6)
 
 ***
 
@@ -31,7 +31,7 @@ Disabling this will ignore the maxAge option.
 
 #### Defined in
 
-[types/express/SendOptions.ts:12](https://github.com/Bracketed/jova.js/blob/7bac1426f2692b33de9a03b3b004d926714c477f/src/types/express/SendOptions.ts#L12)
+[types/express/SendOptions.ts:12](https://github.com/Bracketed/jova.js/blob/328a37360cd4d603ac50493c5045b79b20739725/src/types/express/SendOptions.ts#L12)
 
 ***
 
@@ -50,7 +50,7 @@ The default value is similar to 'ignore', with the exception that this default w
 
 #### Defined in
 
-[types/express/SendOptions.ts:24](https://github.com/Bracketed/jova.js/blob/7bac1426f2692b33de9a03b3b004d926714c477f/src/types/express/SendOptions.ts#L24)
+[types/express/SendOptions.ts:24](https://github.com/Bracketed/jova.js/blob/328a37360cd4d603ac50493c5045b79b20739725/src/types/express/SendOptions.ts#L24)
 
 ***
 
@@ -63,7 +63,7 @@ The end is inclusive in the stream, meaning end: 3 will include the 4th byte in 
 
 #### Defined in
 
-[types/express/SendOptions.ts:30](https://github.com/Bracketed/jova.js/blob/7bac1426f2692b33de9a03b3b004d926714c477f/src/types/express/SendOptions.ts#L30)
+[types/express/SendOptions.ts:30](https://github.com/Bracketed/jova.js/blob/328a37360cd4d603ac50493c5045b79b20739725/src/types/express/SendOptions.ts#L30)
 
 ***
 
@@ -75,7 +75,7 @@ Enable or disable etag generation, defaults to true.
 
 #### Defined in
 
-[types/express/SendOptions.ts:35](https://github.com/Bracketed/jova.js/blob/7bac1426f2692b33de9a03b3b004d926714c477f/src/types/express/SendOptions.ts#L35)
+[types/express/SendOptions.ts:35](https://github.com/Bracketed/jova.js/blob/328a37360cd4d603ac50493c5045b79b20739725/src/types/express/SendOptions.ts#L35)
 
 ***
 
@@ -90,7 +90,7 @@ This is skipped if the requested file already has an extension.
 
 #### Defined in
 
-[types/express/SendOptions.ts:43](https://github.com/Bracketed/jova.js/blob/7bac1426f2692b33de9a03b3b004d926714c477f/src/types/express/SendOptions.ts#L43)
+[types/express/SendOptions.ts:43](https://github.com/Bracketed/jova.js/blob/328a37360cd4d603ac50493c5045b79b20739725/src/types/express/SendOptions.ts#L43)
 
 ***
 
@@ -110,7 +110,7 @@ false
 
 #### Defined in
 
-[types/express/SendOptions.ts:51](https://github.com/Bracketed/jova.js/blob/7bac1426f2692b33de9a03b3b004d926714c477f/src/types/express/SendOptions.ts#L51)
+[types/express/SendOptions.ts:51](https://github.com/Bracketed/jova.js/blob/328a37360cd4d603ac50493c5045b79b20739725/src/types/express/SendOptions.ts#L51)
 
 ***
 
@@ -122,7 +122,7 @@ By default send supports "index.html" files, to disable this set false or to sup
 
 #### Defined in
 
-[types/express/SendOptions.ts:56](https://github.com/Bracketed/jova.js/blob/7bac1426f2692b33de9a03b3b004d926714c477f/src/types/express/SendOptions.ts#L56)
+[types/express/SendOptions.ts:56](https://github.com/Bracketed/jova.js/blob/328a37360cd4d603ac50493c5045b79b20739725/src/types/express/SendOptions.ts#L56)
 
 ***
 
@@ -135,7 +135,7 @@ Uses the file system's last modified value.
 
 #### Defined in
 
-[types/express/SendOptions.ts:62](https://github.com/Bracketed/jova.js/blob/7bac1426f2692b33de9a03b3b004d926714c477f/src/types/express/SendOptions.ts#L62)
+[types/express/SendOptions.ts:62](https://github.com/Bracketed/jova.js/blob/328a37360cd4d603ac50493c5045b79b20739725/src/types/express/SendOptions.ts#L62)
 
 ***
 
@@ -148,7 +148,7 @@ This can also be a string accepted by the ms module.
 
 #### Defined in
 
-[types/express/SendOptions.ts:68](https://github.com/Bracketed/jova.js/blob/7bac1426f2692b33de9a03b3b004d926714c477f/src/types/express/SendOptions.ts#L68)
+[types/express/SendOptions.ts:68](https://github.com/Bracketed/jova.js/blob/328a37360cd4d603ac50493c5045b79b20739725/src/types/express/SendOptions.ts#L68)
 
 ***
 
@@ -160,7 +160,7 @@ Serve files relative to path.
 
 #### Defined in
 
-[types/express/SendOptions.ts:73](https://github.com/Bracketed/jova.js/blob/7bac1426f2692b33de9a03b3b004d926714c477f/src/types/express/SendOptions.ts#L73)
+[types/express/SendOptions.ts:73](https://github.com/Bracketed/jova.js/blob/328a37360cd4d603ac50493c5045b79b20739725/src/types/express/SendOptions.ts#L73)
 
 ***
 
@@ -173,4 +173,4 @@ The start is inclusive, meaning start: 2 will include the 3rd byte in the stream
 
 #### Defined in
 
-[types/express/SendOptions.ts:79](https://github.com/Bracketed/jova.js/blob/7bac1426f2692b33de9a03b3b004d926714c477f/src/types/express/SendOptions.ts#L79)
+[types/express/SendOptions.ts:79](https://github.com/Bracketed/jova.js/blob/328a37360cd4d603ac50493c5045b79b20739725/src/types/express/SendOptions.ts#L79)
