@@ -38,7 +38,7 @@ Gets the Event Listener's Details.
 
 #### Defined in
 
-[registry/types/Events/AppEventType.ts:47](https://github.com/Bracketed/jova.js/blob/26b517ea4e93cd0b576731a9907b32083001442b/src/registry/types/Events/AppEventType.ts#L47)
+[registry/types/Events/AppEventType.ts:47](https://github.com/Bracketed/jova.js/blob/ac0ccaac7d4a33b366af70da2e8c84d77e68a1e0/src/registry/types/Events/AppEventType.ts#L47)
 
 ***
 
@@ -70,7 +70,7 @@ ApplicationEvent.ALL
 
 #### Defined in
 
-[registry/types/Events/AppEventType.ts:23](https://github.com/Bracketed/jova.js/blob/26b517ea4e93cd0b576731a9907b32083001442b/src/registry/types/Events/AppEventType.ts#L23)
+[registry/types/Events/AppEventType.ts:23](https://github.com/Bracketed/jova.js/blob/ac0ccaac7d4a33b366af70da2e8c84d77e68a1e0/src/registry/types/Events/AppEventType.ts#L23)
 
 ***
 
@@ -96,4 +96,4 @@ this.setHandler(this.run)
 
 #### Defined in
 
-[registry/types/Events/AppEventType.ts:36](https://github.com/Bracketed/jova.js/blob/26b517ea4e93cd0b576731a9907b32083001442b/src/registry/types/Events/AppEventType.ts#L36)
+[registry/types/Events/AppEventType.ts:36](https://github.com/Bracketed/jova.js/blob/ac0ccaac7d4a33b366af70da2e8c84d77e68a1e0/src/registry/types/Events/AppEventType.ts#L36)

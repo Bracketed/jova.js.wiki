@@ -3393,4 +3393,4 @@ response
 
 ## Defined in
 
-[utilities/exports/ResponseUtil.ts:16](https://github.com/Bracketed/jova.js/blob/26b517ea4e93cd0b576731a9907b32083001442b/src/utilities/exports/ResponseUtil.ts#L16)
+[utilities/exports/ResponseUtil.ts:16](https://github.com/Bracketed/jova.js/blob/ac0ccaac7d4a33b366af70da2e8c84d77e68a1e0/src/utilities/exports/ResponseUtil.ts#L16)

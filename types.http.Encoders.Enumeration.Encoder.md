@@ -18,7 +18,7 @@ https://en.wikipedia.org/wiki/Brotli
 
 #### Defined in
 
-[types/http/Encoders.ts:15](https://github.com/Bracketed/jova.js/blob/26b517ea4e93cd0b576731a9907b32083001442b/src/types/http/Encoders.ts#L15)
+[types/http/Encoders.ts:15](https://github.com/Bracketed/jova.js/blob/ac0ccaac7d4a33b366af70da2e8c84d77e68a1e0/src/types/http/Encoders.ts#L15)
 
 ***
 
@@ -34,7 +34,7 @@ https://en.wikipedia.org/wiki/Chunked_transfer_encoding
 
 #### Defined in
 
-[types/http/Encoders.ts:39](https://github.com/Bracketed/jova.js/blob/26b517ea4e93cd0b576731a9907b32083001442b/src/types/http/Encoders.ts#L39)
+[types/http/Encoders.ts:39](https://github.com/Bracketed/jova.js/blob/ac0ccaac7d4a33b366af70da2e8c84d77e68a1e0/src/types/http/Encoders.ts#L39)
 
 ***
 
@@ -50,7 +50,7 @@ https://en.wikipedia.org/wiki/Compress
 
 #### Defined in
 
-[types/http/Encoders.ts:21](https://github.com/Bracketed/jova.js/blob/26b517ea4e93cd0b576731a9907b32083001442b/src/types/http/Encoders.ts#L21)
+[types/http/Encoders.ts:21](https://github.com/Bracketed/jova.js/blob/ac0ccaac7d4a33b366af70da2e8c84d77e68a1e0/src/types/http/Encoders.ts#L21)
 
 ***
 
@@ -66,7 +66,7 @@ https://en.wikipedia.org/wiki/DEFLATE
 
 #### Defined in
 
-[types/http/Encoders.ts:27](https://github.com/Bracketed/jova.js/blob/26b517ea4e93cd0b576731a9907b32083001442b/src/types/http/Encoders.ts#L27)
+[types/http/Encoders.ts:27](https://github.com/Bracketed/jova.js/blob/ac0ccaac7d4a33b366af70da2e8c84d77e68a1e0/src/types/http/Encoders.ts#L27)
 
 ***
 
@@ -82,7 +82,7 @@ https://en.wikipedia.org/wiki/Gzip
 
 #### Defined in
 
-[types/http/Encoders.ts:9](https://github.com/Bracketed/jova.js/blob/26b517ea4e93cd0b576731a9907b32083001442b/src/types/http/Encoders.ts#L9)
+[types/http/Encoders.ts:9](https://github.com/Bracketed/jova.js/blob/ac0ccaac7d4a33b366af70da2e8c84d77e68a1e0/src/types/http/Encoders.ts#L9)
 
 ***
 
@@ -98,4 +98,4 @@ https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Encoding
 
 #### Defined in
 
-[types/http/Encoders.ts:33](https://github.com/Bracketed/jova.js/blob/26b517ea4e93cd0b576731a9907b32083001442b/src/types/http/Encoders.ts#L33)
+[types/http/Encoders.ts:33](https://github.com/Bracketed/jova.js/blob/ac0ccaac7d4a33b366af70da2e8c84d77e68a1e0/src/types/http/Encoders.ts#L33)

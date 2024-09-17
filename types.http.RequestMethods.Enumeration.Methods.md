@@ -14,7 +14,7 @@ The ANY request catcher, receive any form of request with this.
 
 #### Defined in
 
-[types/http/RequestMethods.ts:31](https://github.com/Bracketed/jova.js/blob/26b517ea4e93cd0b576731a9907b32083001442b/src/types/http/RequestMethods.ts#L31)
+[types/http/RequestMethods.ts:31](https://github.com/Bracketed/jova.js/blob/ac0ccaac7d4a33b366af70da2e8c84d77e68a1e0/src/types/http/RequestMethods.ts#L31)
 
 ***
 
@@ -26,7 +26,7 @@ The DELETE request method.
 
 #### Defined in
 
-[types/http/RequestMethods.ts:25](https://github.com/Bracketed/jova.js/blob/26b517ea4e93cd0b576731a9907b32083001442b/src/types/http/RequestMethods.ts#L25)
+[types/http/RequestMethods.ts:25](https://github.com/Bracketed/jova.js/blob/ac0ccaac7d4a33b366af70da2e8c84d77e68a1e0/src/types/http/RequestMethods.ts#L25)
 
 ***
 
@@ -38,7 +38,7 @@ The GET request method.
 
 #### Defined in
 
-[types/http/RequestMethods.ts:13](https://github.com/Bracketed/jova.js/blob/26b517ea4e93cd0b576731a9907b32083001442b/src/types/http/RequestMethods.ts#L13)
+[types/http/RequestMethods.ts:13](https://github.com/Bracketed/jova.js/blob/ac0ccaac7d4a33b366af70da2e8c84d77e68a1e0/src/types/http/RequestMethods.ts#L13)
 
 ***
 
@@ -50,7 +50,7 @@ The HEAD request method.
 
 #### Defined in
 
-[types/http/RequestMethods.ts:43](https://github.com/Bracketed/jova.js/blob/26b517ea4e93cd0b576731a9907b32083001442b/src/types/http/RequestMethods.ts#L43)
+[types/http/RequestMethods.ts:43](https://github.com/Bracketed/jova.js/blob/ac0ccaac7d4a33b366af70da2e8c84d77e68a1e0/src/types/http/RequestMethods.ts#L43)
 
 ***
 
@@ -62,7 +62,7 @@ The OPTIONS request method.
 
 #### Defined in
 
-[types/http/RequestMethods.ts:49](https://github.com/Bracketed/jova.js/blob/26b517ea4e93cd0b576731a9907b32083001442b/src/types/http/RequestMethods.ts#L49)
+[types/http/RequestMethods.ts:49](https://github.com/Bracketed/jova.js/blob/ac0ccaac7d4a33b366af70da2e8c84d77e68a1e0/src/types/http/RequestMethods.ts#L49)
 
 ***
 
@@ -74,7 +74,7 @@ The POST request method.
 
 #### Defined in
 
-[types/http/RequestMethods.ts:19](https://github.com/Bracketed/jova.js/blob/26b517ea4e93cd0b576731a9907b32083001442b/src/types/http/RequestMethods.ts#L19)
+[types/http/RequestMethods.ts:19](https://github.com/Bracketed/jova.js/blob/ac0ccaac7d4a33b366af70da2e8c84d77e68a1e0/src/types/http/RequestMethods.ts#L19)
 
 ***
 
@@ -86,4 +86,4 @@ The PUT request method.
 
 #### Defined in
 
-[types/http/RequestMethods.ts:37](https://github.com/Bracketed/jova.js/blob/26b517ea4e93cd0b576731a9907b32083001442b/src/types/http/RequestMethods.ts#L37)
+[types/http/RequestMethods.ts:37](https://github.com/Bracketed/jova.js/blob/ac0ccaac7d4a33b366af70da2e8c84d77e68a1e0/src/types/http/RequestMethods.ts#L37)
