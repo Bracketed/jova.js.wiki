@@ -42,7 +42,7 @@ Gets the Middleware's Details.
 
 #### Defined in
 
-[registry/types/Middlewares/AppMiddlewareType.ts:73](https://github.com/Bracketed/jova.js/blob/deccf571e8ebe797dadfd21c8566d04736b8f0eb/src/registry/types/Middlewares/AppMiddlewareType.ts#L73)
+[registry/types/Middlewares/AppMiddlewareType.ts:73](https://github.com/Bracketed/jova.js/blob/26b517ea4e93cd0b576731a9907b32083001442b/src/registry/types/Middlewares/AppMiddlewareType.ts#L73)
 
 ***
 
@@ -74,7 +74,7 @@ this.runOnAllRoutes(false)
 
 #### Defined in
 
-[registry/types/Middlewares/AppMiddlewareType.ts:62](https://github.com/Bracketed/jova.js/blob/deccf571e8ebe797dadfd21c8566d04736b8f0eb/src/registry/types/Middlewares/AppMiddlewareType.ts#L62)
+[registry/types/Middlewares/AppMiddlewareType.ts:62](https://github.com/Bracketed/jova.js/blob/26b517ea4e93cd0b576731a9907b32083001442b/src/registry/types/Middlewares/AppMiddlewareType.ts#L62)
 
 ***
 
@@ -106,7 +106,7 @@ this.setHandler(this.run)
 
 #### Defined in
 
-[registry/types/Middlewares/AppMiddlewareType.ts:48](https://github.com/Bracketed/jova.js/blob/deccf571e8ebe797dadfd21c8566d04736b8f0eb/src/registry/types/Middlewares/AppMiddlewareType.ts#L48)
+[registry/types/Middlewares/AppMiddlewareType.ts:48](https://github.com/Bracketed/jova.js/blob/26b517ea4e93cd0b576731a9907b32083001442b/src/registry/types/Middlewares/AppMiddlewareType.ts#L48)
 
 ***
 
@@ -138,4 +138,4 @@ this.setMiddlewareName('authorisationMiddleware')
 
 #### Defined in
 
-[registry/types/Middlewares/AppMiddlewareType.ts:33](https://github.com/Bracketed/jova.js/blob/deccf571e8ebe797dadfd21c8566d04736b8f0eb/src/registry/types/Middlewares/AppMiddlewareType.ts#L33)
+[registry/types/Middlewares/AppMiddlewareType.ts:33](https://github.com/Bracketed/jova.js/blob/26b517ea4e93cd0b576731a9907b32083001442b/src/registry/types/Middlewares/AppMiddlewareType.ts#L33)

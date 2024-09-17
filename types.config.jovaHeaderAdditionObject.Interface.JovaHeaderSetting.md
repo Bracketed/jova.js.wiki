@@ -16,7 +16,7 @@ The name of the header.
 
 #### Defined in
 
-[types/config/jovaHeaderAdditionObject.ts:14](https://github.com/Bracketed/jova.js/blob/deccf571e8ebe797dadfd21c8566d04736b8f0eb/src/types/config/jovaHeaderAdditionObject.ts#L14)
+[types/config/jovaHeaderAdditionObject.ts:14](https://github.com/Bracketed/jova.js/blob/26b517ea4e93cd0b576731a9907b32083001442b/src/types/config/jovaHeaderAdditionObject.ts#L14)
 
 ***
 
@@ -28,4 +28,4 @@ The value of the header.
 
 #### Defined in
 
-[types/config/jovaHeaderAdditionObject.ts:20](https://github.com/Bracketed/jova.js/blob/deccf571e8ebe797dadfd21c8566d04736b8f0eb/src/types/config/jovaHeaderAdditionObject.ts#L20)
+[types/config/jovaHeaderAdditionObject.ts:20](https://github.com/Bracketed/jova.js/blob/26b517ea4e93cd0b576731a9907b32083001442b/src/types/config/jovaHeaderAdditionObject.ts#L20)

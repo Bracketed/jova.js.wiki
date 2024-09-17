@@ -682,4 +682,4 @@ The Content Type.
 
 ## Defined in
 
-[utilities/exports/RequestUtil.ts:8](https://github.com/Bracketed/jova.js/blob/deccf571e8ebe797dadfd21c8566d04736b8f0eb/src/utilities/exports/RequestUtil.ts#L8)
+[utilities/exports/RequestUtil.ts:8](https://github.com/Bracketed/jova.js/blob/26b517ea4e93cd0b576731a9907b32083001442b/src/utilities/exports/RequestUtil.ts#L8)

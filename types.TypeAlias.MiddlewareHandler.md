@@ -18,4 +18,4 @@
 
 ## Defined in
 
-[registry/types/Middlewares/MiddlewareHandlerType.ts:3](https://github.com/Bracketed/jova.js/blob/deccf571e8ebe797dadfd21c8566d04736b8f0eb/src/registry/types/Middlewares/MiddlewareHandlerType.ts#L3)
+[registry/types/Middlewares/MiddlewareHandlerType.ts:3](https://github.com/Bracketed/jova.js/blob/26b517ea4e93cd0b576731a9907b32083001442b/src/registry/types/Middlewares/MiddlewareHandlerType.ts#L3)
