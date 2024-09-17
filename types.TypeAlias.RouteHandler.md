@@ -16,4 +16,4 @@
 
 ## Defined in
 
-[registry/types/Routes/RouteHandlerType.ts:3](https://github.com/Bracketed/jova.js/blob/328a37360cd4d603ac50493c5045b79b20739725/src/registry/types/Routes/RouteHandlerType.ts#L3)
+[registry/types/Routes/RouteHandlerType.ts:3](https://github.com/Bracketed/jova.js/blob/deccf571e8ebe797dadfd21c8566d04736b8f0eb/src/registry/types/Routes/RouteHandlerType.ts#L3)
