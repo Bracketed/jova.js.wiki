@@ -16,7 +16,7 @@ Listener Handler Params: `event: ApplicationEvent, ...args: any[]`
 
 #### Defined in
 
-[types/JovaEvents.ts:31](https://github.com/Bracketed/jova.js/blob/d10cb1dcb50629a68b9fccbd955fb96f95684868/src/types/JovaEvents.ts#L31)
+[types/JovaEvents.ts:31](https://github.com/Bracketed/jova.js/blob/7bac1426f2692b33de9a03b3b004d926714c477f/src/types/JovaEvents.ts#L31)
 
 ***
 
@@ -30,7 +30,7 @@ Listener Handler Params: `error: Error | unknown`
 
 #### Defined in
 
-[types/JovaEvents.ts:39](https://github.com/Bracketed/jova.js/blob/d10cb1dcb50629a68b9fccbd955fb96f95684868/src/types/JovaEvents.ts#L39)
+[types/JovaEvents.ts:39](https://github.com/Bracketed/jova.js/blob/7bac1426f2692b33de9a03b3b004d926714c477f/src/types/JovaEvents.ts#L39)
 
 ***
 
@@ -44,7 +44,7 @@ Listener Handler Params: `application: JovaServer`
 
 #### Defined in
 
-[types/JovaEvents.ts:47](https://github.com/Bracketed/jova.js/blob/d10cb1dcb50629a68b9fccbd955fb96f95684868/src/types/JovaEvents.ts#L47)
+[types/JovaEvents.ts:47](https://github.com/Bracketed/jova.js/blob/7bac1426f2692b33de9a03b3b004d926714c477f/src/types/JovaEvents.ts#L47)
 
 ***
 
@@ -58,7 +58,7 @@ Listener Handler Params: `none`
 
 #### Defined in
 
-[types/JovaEvents.ts:15](https://github.com/Bracketed/jova.js/blob/d10cb1dcb50629a68b9fccbd955fb96f95684868/src/types/JovaEvents.ts#L15)
+[types/JovaEvents.ts:15](https://github.com/Bracketed/jova.js/blob/7bac1426f2692b33de9a03b3b004d926714c477f/src/types/JovaEvents.ts#L15)
 
 ***
 
@@ -72,4 +72,4 @@ Listener Handler Params: `request: ApplicationRequest`
 
 #### Defined in
 
-[types/JovaEvents.ts:23](https://github.com/Bracketed/jova.js/blob/d10cb1dcb50629a68b9fccbd955fb96f95684868/src/types/JovaEvents.ts#L23)
+[types/JovaEvents.ts:23](https://github.com/Bracketed/jova.js/blob/7bac1426f2692b33de9a03b3b004d926714c477f/src/types/JovaEvents.ts#L23)

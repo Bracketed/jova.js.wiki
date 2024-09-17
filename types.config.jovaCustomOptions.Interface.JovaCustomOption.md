@@ -16,7 +16,7 @@ The name of the setting.
 
 #### Defined in
 
-[types/config/jovaCustomOptions.ts:14](https://github.com/Bracketed/jova.js/blob/d10cb1dcb50629a68b9fccbd955fb96f95684868/src/types/config/jovaCustomOptions.ts#L14)
+[types/config/jovaCustomOptions.ts:14](https://github.com/Bracketed/jova.js/blob/7bac1426f2692b33de9a03b3b004d926714c477f/src/types/config/jovaCustomOptions.ts#L14)
 
 ***
 
@@ -28,4 +28,4 @@ The value to set it to.
 
 #### Defined in
 
-[types/config/jovaCustomOptions.ts:20](https://github.com/Bracketed/jova.js/blob/d10cb1dcb50629a68b9fccbd955fb96f95684868/src/types/config/jovaCustomOptions.ts#L20)
+[types/config/jovaCustomOptions.ts:20](https://github.com/Bracketed/jova.js/blob/7bac1426f2692b33de9a03b3b004d926714c477f/src/types/config/jovaCustomOptions.ts#L20)
