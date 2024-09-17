@@ -1,4 +1,4 @@
-[Jova.js by Bracketed Softworks v1.0.0](../wiki/modules) / [utilities](../wiki/utilities) / response
+[Jova.js by Bracketed Softworks v1.0.1](../wiki/modules) / [utilities](../wiki/utilities) / response
 
 # Variable: response
 
@@ -3393,4 +3393,4 @@ response
 
 ## Defined in
 
-[utilities/exports/ResponseUtil.ts:16](https://github.com/Bracketed/jova.js/blob/ac0ccaac7d4a33b366af70da2e8c84d77e68a1e0/src/utilities/exports/ResponseUtil.ts#L16)
+[utilities/exports/ResponseUtil.ts:16](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/utilities/exports/ResponseUtil.ts#L16)

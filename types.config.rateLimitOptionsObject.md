@@ -1,4 +1,4 @@
-[Jova.js by Bracketed Softworks v1.0.0](../wiki/modules) / types/config/rateLimitOptionsObject
+[Jova.js by Bracketed Softworks v1.0.1](../wiki/modules) / types/config/rateLimitOptionsObject
 
 # types/config/rateLimitOptionsObject
 

@@ -1,4 +1,4 @@
-[Jova.js by Bracketed Softworks v1.0.0](../wiki/modules) / [utilities](../wiki/utilities) / request
+[Jova.js by Bracketed Softworks v1.0.1](../wiki/modules) / [utilities](../wiki/utilities) / request
 
 # Variable: request
 
@@ -682,4 +682,4 @@ The Content Type.
 
 ## Defined in
 
-[utilities/exports/RequestUtil.ts:8](https://github.com/Bracketed/jova.js/blob/ac0ccaac7d4a33b366af70da2e8c84d77e68a1e0/src/utilities/exports/RequestUtil.ts#L8)
+[utilities/exports/RequestUtil.ts:8](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/utilities/exports/RequestUtil.ts#L8)

@@ -1,4 +1,4 @@
-[Jova.js by Bracketed Softworks v1.0.0](../wiki/modules) / index
+[Jova.js by Bracketed Softworks v1.0.1](../wiki/modules) / index
 
 # index
 
