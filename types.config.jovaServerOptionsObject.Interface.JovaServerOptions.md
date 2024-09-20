@@ -1,4 +1,4 @@
-[Jova.js by Bracketed Softworks v1.0.1](../wiki/modules) / [types/config/jovaServerOptionsObject](../wiki/types.config.jovaServerOptionsObject) / JovaServerOptions
+[Jova.js by Bracketed Softworks v1.0.2](../wiki/modules) / [types/config/jovaServerOptionsObject](../wiki/types.config.jovaServerOptionsObject) / JovaServerOptions
 
 # Interface: JovaServerOptions
 
@@ -22,7 +22,7 @@ An optional base path for all of your routes to begin at.
 
 #### Defined in
 
-[types/config/jovaServerOptionsObject.ts:31](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/types/config/jovaServerOptionsObject.ts#L31)
+[types/config/jovaServerOptionsObject.ts:30](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/config/jovaServerOptionsObject.ts#L30)
 
 ***
 
@@ -35,12 +35,12 @@ Enable cors and set up certain values for the cors middleware.
 #### Default
 
 ```ts
-{}
+undefined
 ```
 
 #### Defined in
 
-[types/config/jovaServerOptionsObject.ts:93](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/types/config/jovaServerOptionsObject.ts#L93)
+[types/config/jovaServerOptionsObject.ts:92](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/config/jovaServerOptionsObject.ts#L92)
 
 ***
 
@@ -58,7 +58,7 @@ Custom headers to be applied to outgoing responses, this is a middleware of opti
 
 #### Defined in
 
-[types/config/jovaServerOptionsObject.ts:87](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/types/config/jovaServerOptionsObject.ts#L87)
+[types/config/jovaServerOptionsObject.ts:86](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/config/jovaServerOptionsObject.ts#L86)
 
 ***
 
@@ -76,7 +76,7 @@ Custom options from express to be set upon the server starting, similar to `sett
 
 #### Defined in
 
-[types/config/jovaServerOptionsObject.ts:81](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/types/config/jovaServerOptionsObject.ts#L81)
+[types/config/jovaServerOptionsObject.ts:80](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/config/jovaServerOptionsObject.ts#L80)
 
 ***
 
@@ -100,7 +100,7 @@ Middlewares built to support __Express__ only, or alternatively you can write th
 
 #### Defined in
 
-[types/config/jovaServerOptionsObject.ts:45](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/types/config/jovaServerOptionsObject.ts#L45)
+[types/config/jovaServerOptionsObject.ts:44](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/config/jovaServerOptionsObject.ts#L44)
 
 ***
 
@@ -112,7 +112,7 @@ Deploy example middlewares and routes when running the Jova.js Server.
 
 #### Defined in
 
-[types/config/jovaServerOptionsObject.ts:24](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/types/config/jovaServerOptionsObject.ts#L24)
+[types/config/jovaServerOptionsObject.ts:23](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/config/jovaServerOptionsObject.ts#L23)
 
 ***
 
@@ -130,7 +130,7 @@ The port for the Jova Server to run on.
 
 #### Defined in
 
-[types/config/jovaServerOptionsObject.ts:51](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/types/config/jovaServerOptionsObject.ts#L51)
+[types/config/jovaServerOptionsObject.ts:50](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/config/jovaServerOptionsObject.ts#L50)
 
 ***
 
@@ -164,7 +164,7 @@ interface LimitConfig {
 
 #### Defined in
 
-[types/config/jovaServerOptionsObject.ts:69](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/types/config/jovaServerOptionsObject.ts#L69)
+[types/config/jovaServerOptionsObject.ts:68](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/config/jovaServerOptionsObject.ts#L68)
 
 ***
 
@@ -177,9 +177,9 @@ Custom settings from express to be enabled or disabled upon the server starting.
 #### Default
 
 ```ts
-{}
+undefined
 ```
 
 #### Defined in
 
-[types/config/jovaServerOptionsObject.ts:75](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/types/config/jovaServerOptionsObject.ts#L75)
+[types/config/jovaServerOptionsObject.ts:74](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/config/jovaServerOptionsObject.ts#L74)

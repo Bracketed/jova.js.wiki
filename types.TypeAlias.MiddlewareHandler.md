@@ -1,4 +1,4 @@
-[Jova.js by Bracketed Softworks v1.0.1](../wiki/modules) / [types](../wiki/types) / MiddlewareHandler
+[Jova.js by Bracketed Softworks v1.0.2](../wiki/modules) / [types](../wiki/types) / MiddlewareHandler
 
 # Type Alias: MiddlewareHandler()
 
@@ -18,4 +18,4 @@
 
 ## Defined in
 
-[registry/types/Middlewares/MiddlewareHandlerType.ts:3](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/registry/types/Middlewares/MiddlewareHandlerType.ts#L3)
+[registry/types/Middlewares/MiddlewareHandlerType.ts:3](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/registry/types/Middlewares/MiddlewareHandlerType.ts#L3)

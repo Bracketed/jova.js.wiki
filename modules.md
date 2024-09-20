@@ -1,4 +1,4 @@
-# Jova.js by Bracketed Softworks v1.0.1
+# Jova.js by Bracketed Softworks v1.0.2
 
 ## Modules
 

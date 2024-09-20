@@ -1,4 +1,4 @@
-[Jova.js by Bracketed Softworks v1.0.1](../wiki/modules) / [utilities](../wiki/utilities) / request
+[Jova.js by Bracketed Softworks v1.0.2](../wiki/modules) / [utilities](../wiki/utilities) / request
 
 # Variable: request
 
@@ -24,29 +24,29 @@ or array is given the _best_ match, if any is returned.
 
 Examples:
 ```js
-    // Accept: text/html
-    request.accepts('html');
-    // => "html"
+// Accept: text/html
+request.accepts('html');
+// => "html"
 
-    // Accept: text/*, application/json
-    request.accepts('html');
-    // => "html"
-    request.accepts('text/html');
-    // => "text/html"
-    request.accepts('json, text');
-    // => "json"
-    request.accepts('application/json');
-    // => "application/json"
+// Accept: text/*, application/json
+request.accepts('html');
+// => "html"
+request.accepts('text/html');
+// => "text/html"
+request.accepts('json, text');
+// => "json"
+request.accepts('application/json');
+// => "application/json"
 
-    // Accept: text/*, application/json
-    request.accepts('image/png');
-    request.accepts('png');
-    // => false
+// Accept: text/*, application/json
+request.accepts('image/png');
+request.accepts('png');
+// => false
 
-    // Accept: text/*;q=.5, application/json
-    request.accepts(['html', 'json']);
-    request.accepts('html, json');
-    // => "json"
+// Accept: text/*;q=.5, application/json
+request.accepts(['html', 'json']);
+request.accepts('html, json');
+// => "json"
 ```
 
 #### Parameters
@@ -62,8 +62,6 @@ The Content Type
 #### Returns
 
 `string` \| `false`
-
-`string | false`
 
 ### acceptsCharset()
 
@@ -89,8 +87,6 @@ The Content Charset
 
 `string` \| `false`
 
-`string | false`
-
 ### acceptsCharsets()
 
 > `readonly` **acceptsCharsets**: (`request`, ...`charsets`) => `string` \| `false`
@@ -112,8 +108,6 @@ The `ApplicationRequest` object from your route handler.
 #### Returns
 
 `string` \| `false`
-
-`string | false`
 
 ### acceptsEncoding()
 
@@ -139,8 +133,6 @@ The Content Encoder
 
 `string` \| `false`
 
-`string | false`
-
 ### acceptsEncodings()
 
 > `readonly` **acceptsEncodings**: (`request`, ...`encodings`) => `string` \| `false`
@@ -162,8 +154,6 @@ The `ApplicationRequest` object from your route handler.
 #### Returns
 
 `string` \| `false`
-
-`string | false`
 
 ### acceptsLanguage()
 
@@ -189,8 +179,6 @@ The Content Language
 
 `string` \| `false`
 
-`string | false`
-
 ### acceptsLanguages()
 
 > `readonly` **acceptsLanguages**: (`request`, ...`langs`) => `string` \| `false`
@@ -213,8 +201,6 @@ The `ApplicationRequest` object from your route handler.
 
 `string` \| `false`
 
-`string | false`
-
 ### acceptsType()
 
 > `readonly` **acceptsType**: (`request`, `type`) => `string` \| `false`
@@ -231,29 +217,29 @@ or array is given the _best_ match, if any is returned.
 
 Examples:
 ```js
-    // Accept: text/html
-    request.accepts('html');
-    // => "html"
+// Accept: text/html
+request.accepts('html');
+// => "html"
 
-    // Accept: text/*, application/json
-    request.accepts('html');
-    // => "html"
-    request.accepts('text/html');
-    // => "text/html"
-    request.accepts('json, text');
-    // => "json"
-    request.accepts('application/json');
-    // => "application/json"
+// Accept: text/*, application/json
+request.accepts('html');
+// => "html"
+request.accepts('text/html');
+// => "text/html"
+request.accepts('json, text');
+// => "json"
+request.accepts('application/json');
+// => "application/json"
 
-    // Accept: text/*, application/json
-    request.accepts('image/png');
-    request.accepts('png');
-    // => false
+// Accept: text/*, application/json
+request.accepts('image/png');
+request.accepts('png');
+// => false
 
-    // Accept: text/*;q=.5, application/json
-    request.accepts(['html', 'json']);
-    request.accepts('html, json');
-    // => "json"
+// Accept: text/*;q=.5, application/json
+request.accepts(['html', 'json']);
+request.accepts('html, json');
+// => "json"
 ```
 
 #### Parameters
@@ -269,8 +255,6 @@ The Content Type
 #### Returns
 
 `string` \| `false`
-
-`string | false`
 
 ### acceptsTypes()
 
@@ -288,29 +272,29 @@ or array is given the _best_ match, if any is returned.
 
 Examples:
 ```js
-    // Accept: text/html
-    request.accepts('html');
-    // => "html"
+// Accept: text/html
+request.accepts('html');
+// => "html"
 
-    // Accept: text/*, application/json
-    request.accepts('html');
-    // => "html"
-    request.accepts('text/html');
-    // => "text/html"
-    request.accepts('json, text');
-    // => "json"
-    request.accepts('application/json');
-    // => "application/json"
+// Accept: text/*, application/json
+request.accepts('html');
+// => "html"
+request.accepts('text/html');
+// => "text/html"
+request.accepts('json, text');
+// => "json"
+request.accepts('application/json');
+// => "application/json"
 
-    // Accept: text/*, application/json
-    request.accepts('image/png');
-    request.accepts('png');
-    // => false
+// Accept: text/*, application/json
+request.accepts('image/png');
+request.accepts('png');
+// => false
 
-    // Accept: text/*;q=.5, application/json
-    request.accepts(['html', 'json']);
-    request.accepts('html, json');
-    // => "json"
+// Accept: text/*;q=.5, application/json
+request.accepts(['html', 'json']);
+request.accepts('html, json');
+// => "json"
 ```
 
 #### Parameters
@@ -324,8 +308,6 @@ The `ApplicationRequest` object from your route handler.
 #### Returns
 
 `string` \| `false`
-
-`string | false`
 
 ### get()
 
@@ -347,8 +329,6 @@ The HTTP request header field.
 
 `undefined` \| `string`
 
-`string | undefined`
-
 ### getHeader()
 
 > `readonly` **getHeader**: (`request`, `field`) => `undefined` \| `string`
@@ -368,8 +348,6 @@ The HTTP request header field.
 #### Returns
 
 `undefined` \| `string`
-
-`string | undefined`
 
 ### header()
 
@@ -391,8 +369,6 @@ The HTTP request header field.
 
 `undefined` \| `string`
 
-`string | undefined`
-
 ### is()
 
 > `readonly` **is**: (`request`, `type`) => `null` \| `string` \| `false`
@@ -402,20 +378,20 @@ header field, and it contains the give mime `type`.
 
 Examples:
 ```js
-     // With Content-Type: text/html; charset=utf-8
-     request.is('html');
-     request.is('text/html');
-     request.is('text/*');
-     // => true
+// With Content-Type: text/html; charset=utf-8
+request.is('html');
+request.is('text/html');
+request.is('text/*');
+// => true
 
-     // When Content-Type is application/json
-     request.is('json');
-     request.is('application/json');
-     request.is('application/*');
-     // => true
+// When Content-Type is application/json
+request.is('json');
+request.is('application/json');
+request.is('application/*');
+// => true
 
-     request.is('html');
-     // => false
+request.is('html');
+// => false
 ```
 
 #### Parameters
@@ -431,8 +407,6 @@ The Content Type.
 #### Returns
 
 `null` \| `string` \| `false`
-
-`string | false | null`
 
 ### isContentType()
 
@@ -443,20 +417,20 @@ header field, and it contains the give mime `type`.
 
 Examples:
 ```js
-     // With Content-Type: text/html; charset=utf-8
-     request.is('html');
-     request.is('text/html');
-     request.is('text/*');
-     // => true
+// With Content-Type: text/html; charset=utf-8
+request.is('html');
+request.is('text/html');
+request.is('text/*');
+// => true
 
-     // When Content-Type is application/json
-     request.is('json');
-     request.is('application/json');
-     request.is('application/*');
-     // => true
+// When Content-Type is application/json
+request.is('json');
+request.is('application/json');
+request.is('application/*');
+// => true
 
-     request.is('html');
-     // => false
+request.is('html');
+// => false
 ```
 
 #### Parameters
@@ -472,8 +446,6 @@ The Content Type.
 #### Returns
 
 `null` \| `string` \| `false`
-
-`string | false | null`
 
 ### isType()
 
@@ -484,20 +456,20 @@ header field, and it contains the give mime `type`.
 
 Examples:
 ```js
-     // With Content-Type: text/html; charset=utf-8
-     request.is('html');
-     request.is('text/html');
-     request.is('text/*');
-     // => true
+// With Content-Type: text/html; charset=utf-8
+request.is('html');
+request.is('text/html');
+request.is('text/*');
+// => true
 
-     // When Content-Type is application/json
-     request.is('json');
-     request.is('application/json');
-     request.is('application/*');
-     // => true
+// When Content-Type is application/json
+request.is('json');
+request.is('application/json');
+request.is('application/*');
+// => true
 
-     request.is('html');
-     // => false
+request.is('html');
+// => false
 ```
 
 #### Parameters
@@ -513,8 +485,6 @@ The Content Type.
 #### Returns
 
 `null` \| `string` \| `false`
-
-`string | false | null`
 
 ### range()
 
@@ -555,8 +525,6 @@ An object that can have the following properties:
 
 `undefined` \| `Ranges` \| `Result`
 
-`RangeParser.Ranges | RangeParser.Result | undefined`
-
 ### verify()
 
 > `readonly` **verify**: (`request`, `type`) => `null` \| `string` \| `false`
@@ -566,20 +534,20 @@ header field, and it contains the give mime `type`.
 
 Examples:
 ```js
-     // With Content-Type: text/html; charset=utf-8
-     request.is('html');
-     request.is('text/html');
-     request.is('text/*');
-     // => true
+// With Content-Type: text/html; charset=utf-8
+request.is('html');
+request.is('text/html');
+request.is('text/*');
+// => true
 
-     // When Content-Type is application/json
-     request.is('json');
-     request.is('application/json');
-     request.is('application/*');
-     // => true
+// When Content-Type is application/json
+request.is('json');
+request.is('application/json');
+request.is('application/*');
+// => true
 
-     request.is('html');
-     // => false
+request.is('html');
+// => false
 ```
 
 #### Parameters
@@ -595,8 +563,6 @@ The Content Type.
 #### Returns
 
 `null` \| `string` \| `false`
-
-`string | false | null`
 
 ### verifyContentType()
 
@@ -607,20 +573,20 @@ header field, and it contains the give mime `type`.
 
 Examples:
 ```js
-     // With Content-Type: text/html; charset=utf-8
-     request.is('html');
-     request.is('text/html');
-     request.is('text/*');
-     // => true
+// With Content-Type: text/html; charset=utf-8
+request.is('html');
+request.is('text/html');
+request.is('text/*');
+// => true
 
-     // When Content-Type is application/json
-     request.is('json');
-     request.is('application/json');
-     request.is('application/*');
-     // => true
+// When Content-Type is application/json
+request.is('json');
+request.is('application/json');
+request.is('application/*');
+// => true
 
-     request.is('html');
-     // => false
+request.is('html');
+// => false
 ```
 
 #### Parameters
@@ -636,8 +602,6 @@ The Content Type.
 #### Returns
 
 `null` \| `string` \| `false`
-
-`string | false | null`
 
 ### verifyType()
 
@@ -648,20 +612,20 @@ header field, and it contains the give mime `type`.
 
 Examples:
 ```js
-     // With Content-Type: text/html; charset=utf-8
-     request.is('html');
-     request.is('text/html');
-     request.is('text/*');
-     // => true
+// With Content-Type: text/html; charset=utf-8
+request.is('html');
+request.is('text/html');
+request.is('text/*');
+// => true
 
-     // When Content-Type is application/json
-     request.is('json');
-     request.is('application/json');
-     request.is('application/*');
-     // => true
+// When Content-Type is application/json
+request.is('json');
+request.is('application/json');
+request.is('application/*');
+// => true
 
-     request.is('html');
-     // => false
+request.is('html');
+// => false
 ```
 
 #### Parameters
@@ -678,8 +642,6 @@ The Content Type.
 
 `null` \| `string` \| `false`
 
-`string | false | null`
-
 ## Defined in
 
-[utilities/exports/RequestUtil.ts:8](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/utilities/exports/RequestUtil.ts#L8)
+[utilities/exports/RequestUtil.ts:8](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/utilities/exports/RequestUtil.ts#L8)

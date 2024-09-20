@@ -1,4 +1,4 @@
-[Jova.js by Bracketed Softworks v1.0.1](../wiki/modules) / types/express/DownloadOptions
+[Jova.js by Bracketed Softworks v1.0.2](../wiki/modules) / types/express/DownloadOptions
 
 # types/express/DownloadOptions
 

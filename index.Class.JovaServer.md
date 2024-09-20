@@ -1,4 +1,4 @@
-[Jova.js by Bracketed Softworks v1.0.1](../wiki/modules) / [index](../wiki/index) / JovaServer
+[Jova.js by Bracketed Softworks v1.0.2](../wiki/modules) / [index](../wiki/index) / JovaServer
 
 # Class: JovaServer
 
@@ -14,13 +14,13 @@ The Jova Server Class.
 
 ### new JovaServer()
 
-> **new JovaServer**(`options`?): [`JovaServer`](../wiki/index.Class.JovaServer)
+> **new JovaServer**(`options`): [`JovaServer`](../wiki/index.Class.JovaServer)
 
 Creates an instance of JovaServer.
 
 #### Parameters
 
-• **options?**: [`JovaServerOptions`](../wiki/types.config.jovaServerOptionsObject.Interface.JovaServerOptions) = `{}`
+• **options**: [`JovaServerOptions`](../wiki/types.config.jovaServerOptionsObject.Interface.JovaServerOptions) = `{}`
 
 #### Returns
 
@@ -29,7 +29,7 @@ Creates an instance of JovaServer.
 #### Default
 
 ```ts
-{}
+undefined
 ```
 
 #### Overrides
@@ -38,7 +38,7 @@ Creates an instance of JovaServer.
 
 #### Defined in
 
-[index.ts:148](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/index.ts#L148)
+[index.ts:147](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/index.ts#L147)
 
 ## Properties
 
@@ -60,7 +60,7 @@ any
 
 #### Defined in
 
-[index.ts:253](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/index.ts#L253)
+[index.ts:251](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/index.ts#L251)
 
 ***
 
@@ -84,7 +84,7 @@ any
 
 #### Defined in
 
-[index.ts:242](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/index.ts#L242)
+[index.ts:240](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/index.ts#L240)
 
 ***
 
@@ -105,7 +105,7 @@ Source: http://expressjs.com/en/5x/api.html#app.locals
 
 #### Defined in
 
-[index.ts:440](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/index.ts#L440)
+[index.ts:438](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/index.ts#L438)
 
 ***
 
@@ -127,7 +127,7 @@ any
 
 #### Defined in
 
-[index.ts:287](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/index.ts#L287)
+[index.ts:285](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/index.ts#L285)
 
 ***
 
@@ -146,26 +146,6 @@ By default will `require()` the engine based on the
 file extension. For example if you try to render
 a "foo.jade" file Express will invoke the following internally:
 
-    app.engine('jade', require('jade').__express);
-
-For engines that do not provide `.__express` out of the box,
-or if you wish to "map" a different extension to the template engine
-you may use this method. For example mapping the EJS template engine to
-".html" files:
-
-    app.engine('html', require('ejs').renderFile);
-
-In this case EJS provides a `.renderFile()` method with
-the same signature that Express expects: `(path, options, callback)`,
-though note that it aliases this method as `ejs.__express` internally
-so if you're using ".ejs" extensions you dont need to do anything.
-
-Some template engines do not follow this convention, the
-[Consolidate.js](https://github.com/visionmedia/consolidate.js)
-library was created to map all of node's popular template
-engines to follow this convention, thus allowing them to
-work seamlessly within Express.
-
 #### Parameters
 
 • **ext**: `string`
@@ -175,6 +155,30 @@ work seamlessly within Express.
 #### Returns
 
 `this`
+
+#### Example
+
+```ts
+app.engine('jade', require('jade').__express);
+
+// For engines that do not provide `.__express` out of the box,
+// or if you wish to "map" a different extension to the template engine
+// you may use this method. For example mapping the EJS template engine to
+// ".html" files:
+
+app.engine('html', require('ejs').renderFile);
+
+// In this case EJS provides a `.renderFile()` method with
+// the same signature that Express expects: `(path, options, callback)`,
+// though note that it aliases this method as `ejs.__express` internally
+// so if you're using ".ejs" extensions you don't need to do anything.
+
+// Some template engines do not follow this convention, the
+// [Consolidate.js](https://github.com/visionmedia/consolidate.js)
+// library was created to map all of node's popular template
+// engines to follow this convention, thus allowing them to
+// work seamlessly within Express.
+```
 
 #### Param
 
@@ -186,7 +190,7 @@ string
 
 #### Defined in
 
-[index.ts:424](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/index.ts#L424)
+[index.ts:422](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/index.ts#L422)
 
 ***
 
@@ -222,7 +226,7 @@ setting) setting string | JovaSettingsTable
 
 #### Defined in
 
-[index.ts:276](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/index.ts#L276)
+[index.ts:274](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/index.ts#L274)
 
 ***
 
@@ -246,7 +250,7 @@ any
 
 #### Defined in
 
-[index.ts:353](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/index.ts#L353)
+[index.ts:351](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/index.ts#L351)
 
 ***
 
@@ -267,7 +271,7 @@ Source: http://expressjs.com/en/5x/api.html#app.locals
 
 #### Defined in
 
-[index.ts:456](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/index.ts#L456)
+[index.ts:454](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/index.ts#L454)
 
 ***
 
@@ -290,35 +294,7 @@ any
 
 #### Defined in
 
-[index.ts:393](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/index.ts#L393)
-
-***
-
-### mount
-
-> `readonly` **mount**: `string` \| `string`[]
-
-The `mount` property contains one or more path patterns on which a sub-app was mounted.
-
-Source: http://expressjs.com/en/5x/api.html#app.mountpath
-
-#### Defined in
-
-[index.ts:466](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/index.ts#L466)
-
-***
-
-### mountpath
-
-> `readonly` **mountpath**: `string` \| `string`[]
-
-The `mountpath` property contains one or more path patterns on which a sub-app was mounted.
-
-Source: http://expressjs.com/en/5x/api.html#app.mountpath
-
-#### Defined in
-
-[index.ts:476](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/index.ts#L476)
+[index.ts:391](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/index.ts#L391)
 
 ***
 
@@ -342,7 +318,7 @@ any
 
 #### Defined in
 
-[index.ts:367](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/index.ts#L367)
+[index.ts:365](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/index.ts#L365)
 
 ***
 
@@ -361,23 +337,10 @@ which use normalized placeholders. For example a _:user_id_ parameter
 could automatically load a user's information from the database without
 any additional code,
 
-The callback uses the samesignature as middleware, the only differencing
+The callback uses the same signature as middleware, the only differencing
 being that the value of the placeholder is passed, in this case the _id_
 of the user. Once the `next()` function is invoked, just like middleware
 it will continue on to execute the route, or subsequent parameter functions.
-
-     app.param('user_id', function(req, res, next, id){
-       User.find(id, function(err, user){
-         if (err) {
-           next(err);
-         } else if (user) {
-           req.user = user;
-           next();
-         } else {
-           next(new Error('failed to load user'));
-         }
-       });
-     });
 
 #### Parameters
 
@@ -388,6 +351,23 @@ it will continue on to execute the route, or subsequent parameter functions.
 #### Returns
 
 `this`
+
+#### Example
+
+```ts
+app.param('user_id', function(req, res, next, id){
+  User.find(id, function(err, user){
+    if (err) {
+      next(err);
+    } else if (user) {
+      req.user = user;
+      next();
+    } else {
+      next(new Error('failed to load user'));
+    }
+  });
+});
+```
 
 Alternatively, you can pass only a callback, in which case you have the opportunity to alter the app.param()
 
@@ -405,7 +385,7 @@ since version 4.11
 
 #### Defined in
 
-[index.ts:296](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/index.ts#L296)
+[index.ts:294](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/index.ts#L294)
 
 ***
 
@@ -416,7 +396,7 @@ since version 4.11
 Returns the canonical path of the application, a string.
 
 The behavior of this method can become very complicated in complex cases of mounted apps:
-it is usually better to use request.baseUrl to get the canonical path of the app.
+it is usually better to use request.baseUrl to get the canonical path of the application.
 
 Source: http://expressjs.com/en/5x/api.html#app.path
 
@@ -435,7 +415,7 @@ return value would be "/blog/admin".
 
 #### Defined in
 
-[index.ts:489](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/index.ts#L489)
+[index.ts:467](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/index.ts#L467)
 
 ***
 
@@ -459,7 +439,7 @@ The port number defined by the Server Options or in the `listen` function.
 
 #### Defined in
 
-[index.ts:120](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/index.ts#L120)
+[index.ts:119](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/index.ts#L119)
 
 ***
 
@@ -481,7 +461,7 @@ any
 
 #### Defined in
 
-[index.ts:307](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/index.ts#L307)
+[index.ts:305](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/index.ts#L305)
 
 ***
 
@@ -503,7 +483,7 @@ any
 
 #### Defined in
 
-[index.ts:318](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/index.ts#L318)
+[index.ts:316](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/index.ts#L316)
 
 ***
 
@@ -515,7 +495,7 @@ The application registry, contains all the routes, middlewares and event handler
 
 #### Defined in
 
-[index.ts:137](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/index.ts#L137)
+[index.ts:136](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/index.ts#L136)
 
 ***
 
@@ -533,12 +513,6 @@ Render the given view `name` name with `options`
 and a callback accepting an error and the
 rendered template string.
 
-Example:
-
-   app.render('email', { name: 'Tobi' }, function(err, html){
-     // ...
-   })
-
 #### Parameters
 
 • **name**: `string`
@@ -550,6 +524,14 @@ Example:
 #### Returns
 
 `void`
+
+#### Example
+
+```ts
+app.render('email', { name: 'Tobi' }, function(err, html){
+  // ...
+});
+```
 
 #### Parameters
 
@@ -563,7 +545,7 @@ Example:
 
 #### Defined in
 
-[index.ts:329](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/index.ts#L329)
+[index.ts:327](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/index.ts#L327)
 
 ***
 
@@ -598,7 +580,7 @@ Source: http://expressjs.com/en/5x/api.html#app.route
 
 #### Defined in
 
-[index.ts:339](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/index.ts#L339)
+[index.ts:337](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/index.ts#L337)
 
 ***
 
@@ -621,7 +603,7 @@ any
 
 #### Defined in
 
-[index.ts:380](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/index.ts#L380)
+[index.ts:378](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/index.ts#L378)
 
 ## Methods
 
@@ -643,7 +625,7 @@ Check for a free port to host your Jova server, optionally fund an available one
 
 #### Defined in
 
-[index.ts:201](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/index.ts#L201)
+[index.ts:199](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/index.ts#L199)
 
 ***
 
@@ -685,7 +667,7 @@ await server.listen(3000, true); // With port increment
 
 #### Defined in
 
-[index.ts:610](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/index.ts#L610)
+[index.ts:587](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/index.ts#L587)
 
 ***
 
@@ -697,8 +679,8 @@ Assigns setting name to value.
 You may store any value that you want, but certain names can be used to configure the behavior of the server.
 These special names are listed in the app settings table.
 
-Calling app.set('foo', true) for a Boolean property is the same as calling app.enable('foo').
-Similarly, calling app.set('foo', false) for a Boolean property is the same as calling app.disable('foo').
+Calling application.set('foo', true) for a Boolean property is the same as calling application.enable('foo').
+Similarly, calling application.set('foo', false) for a Boolean property is the same as calling application.disable('foo').
 
 Source: http://expressjs.com/en/5x/api.html#app.set
 
@@ -718,19 +700,19 @@ any
 
 #### Defined in
 
-[index.ts:410](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/index.ts#L410)
+[index.ts:408](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/index.ts#L408)
 
 ***
 
 ### testServerDeploy()
 
-> **testServerDeploy**(`port`?, `exit`?): [`Promise`](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Promise)\<`void`\>
+> **testServerDeploy**(`port`, `exit`?): [`Promise`](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Promise)\<`void`\>
 
 Run a Jova test server, starts up and shuts back down returning an optional 0 exit code for success or 1 for error.
 
 #### Parameters
 
-• **port?**: `string` \| `number`
+• **port**: `string` \| `number`
 
 • **exit?**: `true`
 
@@ -740,4 +722,4 @@ Run a Jova test server, starts up and shuts back down returning an optional 0 ex
 
 #### Defined in
 
-[index.ts:669](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/index.ts#L669)
+[index.ts:643](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/index.ts#L643)

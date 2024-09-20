@@ -1,8 +1,10 @@
-[Jova.js by Bracketed Softworks v1.0.1](../wiki/modules) / [types/JovaEvents](../wiki/types.JovaEvents) / ApplicationEvent
+[Jova.js by Bracketed Softworks v1.0.2](../wiki/modules) / [types/JovaEvents](../wiki/types.JovaEvents) / ApplicationEvent
 
 # Enumeration: ApplicationEvent
 
 Events for Jova Listeners.
+
+ string
 
 ## Enumeration Members
 
@@ -14,9 +16,11 @@ Catch all events.
 
 Listener Handler Params: `event: ApplicationEvent, ...args: any[]`
 
+ string
+
 #### Defined in
 
-[types/JovaEvents.ts:31](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/types/JovaEvents.ts#L31)
+[types/JovaEvents.ts:31](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/JovaEvents.ts#L31)
 
 ***
 
@@ -28,9 +32,11 @@ If an error occurs in the Jova Server.
 
 Listener Handler Params: `error: Error | unknown`
 
+ string
+
 #### Defined in
 
-[types/JovaEvents.ts:39](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/types/JovaEvents.ts#L39)
+[types/JovaEvents.ts:39](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/JovaEvents.ts#L39)
 
 ***
 
@@ -38,13 +44,15 @@ Listener Handler Params: `error: Error | unknown`
 
 > **MOUNT**: `"mount"`
 
-The mount event is fired on a sub-app, when it is mounted on a parent app. The parent app is passed to the callback function.
+The mount event is fired on a sub-app, when it is mounted on a parent application. The parent app is passed to the callback function.
 
 Listener Handler Params: `application: JovaServer`
 
+ string
+
 #### Defined in
 
-[types/JovaEvents.ts:47](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/types/JovaEvents.ts#L47)
+[types/JovaEvents.ts:47](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/JovaEvents.ts#L47)
 
 ***
 
@@ -56,9 +64,11 @@ When the Jova Server has successfully started.
 
 Listener Handler Params: `none`
 
+ string
+
 #### Defined in
 
-[types/JovaEvents.ts:15](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/types/JovaEvents.ts#L15)
+[types/JovaEvents.ts:15](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/JovaEvents.ts#L15)
 
 ***
 
@@ -70,6 +80,8 @@ When a route runs its handler function.
 
 Listener Handler Params: `request: ApplicationRequest`
 
+ string
+
 #### Defined in
 
-[types/JovaEvents.ts:23](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/types/JovaEvents.ts#L23)
+[types/JovaEvents.ts:23](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/JovaEvents.ts#L23)

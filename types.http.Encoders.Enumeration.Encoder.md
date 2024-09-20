@@ -1,4 +1,4 @@
-[Jova.js by Bracketed Softworks v1.0.1](../wiki/modules) / [types/http/Encoders](../wiki/types.http.Encoders) / Encoder
+[Jova.js by Bracketed Softworks v1.0.2](../wiki/modules) / [types/http/Encoders](../wiki/types.http.Encoders) / Encoder
 
 # Enumeration: Encoder
 
@@ -18,7 +18,7 @@ https://en.wikipedia.org/wiki/Brotli
 
 #### Defined in
 
-[types/http/Encoders.ts:15](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/types/http/Encoders.ts#L15)
+[types/http/Encoders.ts:15](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/http/Encoders.ts#L15)
 
 ***
 
@@ -34,7 +34,7 @@ https://en.wikipedia.org/wiki/Chunked_transfer_encoding
 
 #### Defined in
 
-[types/http/Encoders.ts:39](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/types/http/Encoders.ts#L39)
+[types/http/Encoders.ts:39](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/http/Encoders.ts#L39)
 
 ***
 
@@ -50,7 +50,7 @@ https://en.wikipedia.org/wiki/Compress
 
 #### Defined in
 
-[types/http/Encoders.ts:21](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/types/http/Encoders.ts#L21)
+[types/http/Encoders.ts:21](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/http/Encoders.ts#L21)
 
 ***
 
@@ -66,7 +66,7 @@ https://en.wikipedia.org/wiki/DEFLATE
 
 #### Defined in
 
-[types/http/Encoders.ts:27](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/types/http/Encoders.ts#L27)
+[types/http/Encoders.ts:27](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/http/Encoders.ts#L27)
 
 ***
 
@@ -82,7 +82,7 @@ https://en.wikipedia.org/wiki/Gzip
 
 #### Defined in
 
-[types/http/Encoders.ts:9](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/types/http/Encoders.ts#L9)
+[types/http/Encoders.ts:9](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/http/Encoders.ts#L9)
 
 ***
 
@@ -98,4 +98,4 @@ https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Encoding
 
 #### Defined in
 
-[types/http/Encoders.ts:33](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/types/http/Encoders.ts#L33)
+[types/http/Encoders.ts:33](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/http/Encoders.ts#L33)

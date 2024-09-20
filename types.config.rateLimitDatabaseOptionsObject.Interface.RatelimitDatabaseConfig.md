@@ -1,4 +1,4 @@
-[Jova.js by Bracketed Softworks v1.0.1](../wiki/modules) / [types/config/rateLimitDatabaseOptionsObject](../wiki/types.config.rateLimitDatabaseOptionsObject) / RatelimitDatabaseConfig
+[Jova.js by Bracketed Softworks v1.0.2](../wiki/modules) / [types/config/rateLimitDatabaseOptionsObject](../wiki/types.config.rateLimitDatabaseOptionsObject) / RatelimitDatabaseConfig
 
 # Interface: RatelimitDatabaseConfig
 
@@ -22,7 +22,7 @@ The redis database to to use for your redis config, default `0`.
 
 #### Defined in
 
-[types/config/rateLimitDatabaseOptionsObject.ts:39](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/types/config/rateLimitDatabaseOptionsObject.ts#L39)
+[types/config/rateLimitDatabaseOptionsObject.ts:38](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/config/rateLimitDatabaseOptionsObject.ts#L38)
 
 ***
 
@@ -34,7 +34,7 @@ The host ip or hostname of your redis server.
 
 #### Defined in
 
-[types/config/rateLimitDatabaseOptionsObject.ts:20](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/types/config/rateLimitDatabaseOptionsObject.ts#L20)
+[types/config/rateLimitDatabaseOptionsObject.ts:19](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/config/rateLimitDatabaseOptionsObject.ts#L19)
 
 ***
 
@@ -46,7 +46,7 @@ The username to log into your redis server with, optional but can be configured 
 
 #### Defined in
 
-[types/config/rateLimitDatabaseOptionsObject.ts:32](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/types/config/rateLimitDatabaseOptionsObject.ts#L32)
+[types/config/rateLimitDatabaseOptionsObject.ts:31](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/config/rateLimitDatabaseOptionsObject.ts#L31)
 
 ***
 
@@ -64,7 +64,7 @@ The port number for your redis server.
 
 #### Defined in
 
-[types/config/rateLimitDatabaseOptionsObject.ts:14](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/types/config/rateLimitDatabaseOptionsObject.ts#L14)
+[types/config/rateLimitDatabaseOptionsObject.ts:13](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/config/rateLimitDatabaseOptionsObject.ts#L13)
 
 ***
 
@@ -76,4 +76,4 @@ The username to log into your redis server with, optional but can be configured 
 
 #### Defined in
 
-[types/config/rateLimitDatabaseOptionsObject.ts:26](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/types/config/rateLimitDatabaseOptionsObject.ts#L26)
+[types/config/rateLimitDatabaseOptionsObject.ts:25](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/config/rateLimitDatabaseOptionsObject.ts#L25)

@@ -1,4 +1,4 @@
-[Jova.js by Bracketed Softworks v1.0.1](../wiki/modules) / [types/config/rateLimitOptionsObject](../wiki/types.config.rateLimitOptionsObject) / RatelimitConfig
+[Jova.js by Bracketed Softworks v1.0.2](../wiki/modules) / [types/config/rateLimitOptionsObject](../wiki/types.config.rateLimitOptionsObject) / RatelimitConfig
 
 # Interface: RatelimitConfig
 
@@ -16,7 +16,7 @@ Allow requests to be counted into the bucket even if the Jova.js server fails to
 
 #### Defined in
 
-[types/config/rateLimitOptionsObject.ts:132](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/types/config/rateLimitOptionsObject.ts#L132)
+[types/config/rateLimitOptionsObject.ts:131](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/config/rateLimitOptionsObject.ts#L131)
 
 ***
 
@@ -28,7 +28,7 @@ Count all failed requests after the ratelimit bucket is full.
 
 #### Defined in
 
-[types/config/rateLimitOptionsObject.ts:126](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/types/config/rateLimitOptionsObject.ts#L126)
+[types/config/rateLimitOptionsObject.ts:125](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/config/rateLimitOptionsObject.ts#L125)
 
 ***
 
@@ -52,7 +52,7 @@ Can be a connection string
 
 #### Defined in
 
-[types/config/rateLimitOptionsObject.ts:141](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/types/config/rateLimitOptionsObject.ts#L141)
+[types/config/rateLimitOptionsObject.ts:140](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/config/rateLimitOptionsObject.ts#L140)
 
 ***
 
@@ -64,7 +64,7 @@ Time in milliseconds until the Ratelimit bucket refreshes.
 
 #### Defined in
 
-[types/config/rateLimitOptionsObject.ts:21](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/types/config/rateLimitOptionsObject.ts#L21)
+[types/config/rateLimitOptionsObject.ts:20](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/config/rateLimitOptionsObject.ts#L20)
 
 ***
 
@@ -76,7 +76,7 @@ The amount of requests that can be made before being Ratelimited.
 
 #### Defined in
 
-[types/config/rateLimitOptionsObject.ts:27](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/types/config/rateLimitOptionsObject.ts#L27)
+[types/config/rateLimitOptionsObject.ts:26](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/config/rateLimitOptionsObject.ts#L26)
 
 ***
 
@@ -167,7 +167,7 @@ enum HttpStatus {
 
 #### Defined in
 
-[types/config/rateLimitOptionsObject.ts:114](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/types/config/rateLimitOptionsObject.ts#L114)
+[types/config/rateLimitOptionsObject.ts:113](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/config/rateLimitOptionsObject.ts#L113)
 
 ***
 
@@ -179,7 +179,7 @@ A custom middleware to handle rate limited requests.
 
 #### Defined in
 
-[types/config/rateLimitOptionsObject.ts:120](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/types/config/rateLimitOptionsObject.ts#L120)
+[types/config/rateLimitOptionsObject.ts:119](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/config/rateLimitOptionsObject.ts#L119)
 
 ***
 
@@ -191,4 +191,4 @@ The message for the server to respond when the rate limit is maxed.
 
 #### Defined in
 
-[types/config/rateLimitOptionsObject.ts:33](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/types/config/rateLimitOptionsObject.ts#L33)
+[types/config/rateLimitOptionsObject.ts:32](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/config/rateLimitOptionsObject.ts#L32)

@@ -1,4 +1,4 @@
-[Jova.js by Bracketed Softworks v1.0.1](../wiki/modules) / [utilities](../wiki/utilities) / response
+[Jova.js by Bracketed Softworks v1.0.2](../wiki/modules) / [utilities](../wiki/utilities) / response
 
 # Variable: response
 
@@ -24,8 +24,6 @@ The `ApplicationResponse` object from your route handler.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 ### addAttachment()
 
 > `readonly` **addAttachment**: (`response`, `filename`?) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -45,8 +43,6 @@ The filename for the attachment.
 #### Returns
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
-
-response
 
 ### addCookie()
 
@@ -76,8 +72,6 @@ The cookie options.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 #### Example
 
 ```ts
@@ -86,6 +80,8 @@ response.cookie('rememberme', '1', { expires: new Date(Date.now() + 900000), htt
 
 // save as above
 response.cookie('rememberme', '1', { maxAge: 900000, httpOnly: true })
+
+@readonly
 ```
 
 ### addFile()
@@ -110,18 +106,17 @@ dynamic situations. The code backing `response.sendFile()` is actually
 the same code, so HTTP cache support etc is identical.
 
 ```js
-    app.get('/user/:uid/photos/:file', function(req, res){
-      var uid = req.params.uid
-        , file = req.params.file;
-
-      req.user.mayViewFilesFrom(uid, function(yes){
-        if (yes) {
-          response.sendFile('/uploads/' + uid + '/' + file);
-        } else {
-          response.send(403, 'Sorry! you cant see that.');
-        }
-      });
-    });
+application.get('/user/:uid/photos/:file', function(req, res){
+  var uid = req.params.uid
+, file = req.params.file;
+  req.user.mayViewFilesFrom(uid, function(yes){
+if (yes) {
+ response.sendFile('/uploads/' + uid + '/' + file);
+} else {
+ response.send(403, 'Sorry! you cant see that.');
+}
+  });
+});
 ```
 
 #### Parameters
@@ -138,15 +133,13 @@ The `ApplicationResponse` object from your route handler.
 
 `void`
 
-response
-
 ### addHeader()
 
 > `readonly` **addHeader**: (`response`, `field`, `value`?) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
 Appends the specified value to the HTTP response header field.
 If the header is not already set, it creates the header with the specified value.
-The value parameter can be a string or an array.
+The value parameter can be a `string` or an `array`.
 
 Note: calling `response.set()` after `response.append()` will reset the previously-set header value.
 
@@ -167,8 +160,6 @@ The value to the header.
 #### Returns
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
-
-response
 
 ### addLocation()
 
@@ -201,8 +192,6 @@ The url for the location to be set to.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 ### addLocationHeader()
 
 > `readonly` **addLocationHeader**: (`response`, `url`) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -233,8 +222,6 @@ The url for the location to be set to.
 #### Returns
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
-
-response
 
 ### advancedDownload()
 
@@ -276,8 +263,6 @@ The callback if an error occurs.
 
 `void`
 
-void
-
 ### advancedRender()
 
 > `readonly` **advancedRender**: (`response`, `view`, `options`?, `callback`?) => `void`
@@ -311,8 +296,6 @@ Optional callback to the render function.
 
 `void`
 
-response
-
 ### alreadyReported()
 
 > `readonly` **alreadyReported**: (`response`) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -329,15 +312,13 @@ The `ApplicationResponse` object from your route handler.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 ### append()
 
 > `readonly` **append**: (`response`, `field`, `value`?) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
 Appends the specified value to the HTTP response header field.
 If the header is not already set, it creates the header with the specified value.
-The value parameter can be a string or an array.
+The value parameter can be a `string` or an `array`.
 
 Note: calling `response.set()` after `response.append()` will reset the previously-set header value.
 
@@ -358,8 +339,6 @@ The value to the header.
 #### Returns
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
-
-response
 
 ### appendHeader()
 
@@ -367,7 +346,7 @@ response
 
 Appends the specified value to the HTTP response header field.
 If the header is not already set, it creates the header with the specified value.
-The value parameter can be a string or an array.
+The value parameter can be a `string` or an `array`.
 
 Note: calling `response.set()` after `response.append()` will reset the previously-set header value.
 
@@ -388,8 +367,6 @@ The value to the header.
 #### Returns
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
-
-response
 
 ### attach()
 
@@ -411,8 +388,6 @@ The filename for the attachment.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 ### attachFile()
 
 > `readonly` **attachFile**: (`response`, `filename`?) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -432,8 +407,6 @@ The filename for the attachment.
 #### Returns
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
-
-response
 
 ### attachment()
 
@@ -455,8 +428,6 @@ The filename for the attachment.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 ### badGateway()
 
 > `readonly` **badGateway**: (`response`) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -473,8 +444,6 @@ The `ApplicationResponse` object from your route handler.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 ### badRequest()
 
 > `readonly` **badRequest**: (`response`) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -490,8 +459,6 @@ The `ApplicationResponse` object from your route handler.
 #### Returns
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
-
-response
 
 ### callbackedEnd()
 
@@ -527,8 +494,6 @@ Callback for when the stream is finished.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 ### chunkedEnd()
 
 > `readonly` **chunkedEnd**: (`response`, `chunk`, `callback`?) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -557,8 +522,8 @@ The `ApplicationResponse` object from your route handler.
 
 • **chunk**: `any`
 
-Optional data to write. For streams not operating in object mode, `chunk` must be a {string}, {Buffer},
-{TypedArray} or {DataView}. For object mode streams, `chunk` may be any JavaScript value other than `null`.
+Optional data to write. For streams not operating in object mode, `chunk` must be a `string`, `Buffer`,
+`TypedArray` or `DataView`. For object mode streams, `chunk` may be any JavaScript value other than `null`.
 
 • **callback?**
 
@@ -567,8 +532,6 @@ Callback for when the stream is finished.
 #### Returns
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
-
-response
 
 ### clear()
 
@@ -594,8 +557,6 @@ The target cookie options.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 ### clearCookie()
 
 > `readonly` **clearCookie**: (`response`, `name`, `options`?) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -620,8 +581,6 @@ The target cookie options.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 ### code()
 
 > `readonly` **code**: (`response`, `code`) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -631,10 +590,10 @@ Source: http://expressjs.com/4x/api.html#res.sendStatus
 
 Examples:
 ```js
-   response.sendStatus(200); // equivalent to response.status(200).send('OK')
-   response.sendStatus(403); // equivalent to response.status(403).send('Forbidden')
-   response.sendStatus(404); // equivalent to response.status(404).send('Not Found')
-   response.sendStatus(500); // equivalent to response.status(500).send('Internal Server Error')
+response.sendStatus(200); // equivalent to response.status(200).send('OK')
+response.sendStatus(403); // equivalent to response.status(403).send('Forbidden')
+response.sendStatus(404); // equivalent to response.status(404).send('Not Found')
+response.sendStatus(500); // equivalent to response.status(500).send('Internal Server Error')
 ```
 
 #### Parameters
@@ -651,8 +610,6 @@ The response status code.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 ### conflict()
 
 > `readonly` **conflict**: (`response`) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -668,8 +625,6 @@ The `ApplicationResponse` object from your route handler.
 #### Returns
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
-
-response
 
 ### contentType()
 
@@ -701,8 +656,6 @@ The response content type.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 ### continue()
 
 > `readonly` **continue**: (`response`) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -718,8 +671,6 @@ The `ApplicationResponse` object from your route handler.
 #### Returns
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
-
-response
 
 ### cookie()
 
@@ -749,8 +700,6 @@ The cookie options.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 #### Example
 
 ```ts
@@ -759,6 +708,8 @@ response.cookie('rememberme', '1', { expires: new Date(Date.now() + 900000), htt
 
 // save as above
 response.cookie('rememberme', '1', { maxAge: 900000, httpOnly: true })
+
+@readonly
 ```
 
 ### created()
@@ -776,8 +727,6 @@ The `ApplicationResponse` object from your route handler.
 #### Returns
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
-
-response
 
 ### deleteCookie()
 
@@ -802,8 +751,6 @@ The target cookie options.
 #### Returns
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
-
-response
 
 ### download()
 
@@ -837,8 +784,6 @@ The callback if an error occurs.
 
 `void`
 
-void
-
 ### earlyHints()
 
 > `readonly` **earlyHints**: (`response`) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -854,8 +799,6 @@ The `ApplicationResponse` object from your route handler.
 #### Returns
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
-
-response
 
 ### encodedEnd()
 
@@ -885,8 +828,8 @@ The `ApplicationResponse` object from your route handler.
 
 • **chunk**: `any`
 
-Optional data to write. For streams not operating in object mode, `chunk` must be a {string}, {Buffer},
-{TypedArray} or {DataView}. For object mode streams, `chunk` may be any JavaScript value other than `null`.
+Optional data to write. For streams not operating in object mode, `chunk` must be a `string`, `Buffer`,
+`TypedArray` or `DataView`. For object mode streams, `chunk` may be any JavaScript value other than `null`.
 
 • **encoding**: `BufferEncoding`
 
@@ -899,8 +842,6 @@ Callback for when the stream is finished.
 #### Returns
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
-
-response
 
 ### end()
 
@@ -932,8 +873,6 @@ The `ApplicationResponse` object from your route handler.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 ### expectationFailed()
 
 > `readonly` **expectationFailed**: (`response`) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -950,8 +889,6 @@ The `ApplicationResponse` object from your route handler.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 ### failedDependency()
 
 > `readonly` **failedDependency**: (`response`) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -967,8 +904,6 @@ The `ApplicationResponse` object from your route handler.
 #### Returns
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
-
-response
 
 ### file()
 
@@ -992,18 +927,17 @@ dynamic situations. The code backing `response.sendFile()` is actually
 the same code, so HTTP cache support etc is identical.
 
 ```js
-    app.get('/user/:uid/photos/:file', function(req, res){
-      var uid = req.params.uid
-        , file = req.params.file;
-
-      req.user.mayViewFilesFrom(uid, function(yes){
-        if (yes) {
-          response.sendFile('/uploads/' + uid + '/' + file);
-        } else {
-          response.send(403, 'Sorry! you cant see that.');
-        }
-      });
-    });
+application.get('/user/:uid/photos/:file', function(req, res){
+  var uid = req.params.uid
+, file = req.params.file;
+  req.user.mayViewFilesFrom(uid, function(yes){
+if (yes) {
+ response.sendFile('/uploads/' + uid + '/' + file);
+} else {
+ response.send(403, 'Sorry! you cant see that.');
+}
+  });
+});
 ```
 
 #### Parameters
@@ -1020,8 +954,6 @@ The `ApplicationResponse` object from your route handler.
 
 `void`
 
-response
-
 ### forbidden()
 
 > `readonly` **forbidden**: (`response`) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -1037,8 +969,6 @@ The `ApplicationResponse` object from your route handler.
 #### Returns
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
-
-response
 
 ### format()
 
@@ -1057,37 +987,39 @@ no match is performed the server responds with
 Content-Type is set for you, however if you choose
 you may alter this within the callback using `response.type()`
 or `response.set('Content-Type', ...)`.
+```js
+response.format({
+'text/plain': function(){
+  response.send('hey');
+},
 
-   response.format({
-     'text/plain': function(){
-       response.send('hey');
-     },
+'text/html': function(){
+  response.send('<p>hey</p>');
+},
 
-     'text/html': function(){
-       response.send('<p>hey</p>');
-     },
-
-     'appliation/json': function(){
-       response.send({ message: 'hey' });
-     }
-   });
+'appliation/json': function(){
+  response.send({ message: 'hey' });
+}
+});
+```
 
 In addition to canonicalized MIME types you may
 also use `extnames` mapped to these types:
+```js
+response.format({
+text: function(){
+  response.send('hey');
+},
 
-   response.format({
-     text: function(){
-       response.send('hey');
-     },
+html: function(){
+  response.send('<p>hey</p>');
+},
 
-     html: function(){
-       response.send('<p>hey</p>');
-     },
-
-     json: function(){
-       response.send({ message: 'hey' });
-     }
-   });
+json: function(){
+  response.send({ message: 'hey' });
+}
+});
+```
 
 By default Express passes an `Error`
 with a `.status` of 406 to `next(err)`
@@ -1108,8 +1040,6 @@ The object to be formatted.
 #### Returns
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
-
-response
 
 ### formatObject()
 
@@ -1128,37 +1058,39 @@ no match is performed the server responds with
 Content-Type is set for you, however if you choose
 you may alter this within the callback using `response.type()`
 or `response.set('Content-Type', ...)`.
+```js
+response.format({
+'text/plain': function(){
+  response.send('hey');
+},
 
-   response.format({
-     'text/plain': function(){
-       response.send('hey');
-     },
+'text/html': function(){
+  response.send('<p>hey</p>');
+},
 
-     'text/html': function(){
-       response.send('<p>hey</p>');
-     },
-
-     'appliation/json': function(){
-       response.send({ message: 'hey' });
-     }
-   });
+'appliation/json': function(){
+  response.send({ message: 'hey' });
+}
+});
+```
 
 In addition to canonicalized MIME types you may
 also use `extnames` mapped to these types:
+```js
+response.format({
+text: function(){
+  response.send('hey');
+},
 
-   response.format({
-     text: function(){
-       response.send('hey');
-     },
+html: function(){
+  response.send('<p>hey</p>');
+},
 
-     html: function(){
-       response.send('<p>hey</p>');
-     },
-
-     json: function(){
-       response.send({ message: 'hey' });
-     }
-   });
+json: function(){
+  response.send({ message: 'hey' });
+}
+});
+```
 
 By default Express passes an `Error`
 with a `.status` of 406 to `next(err)`
@@ -1180,8 +1112,6 @@ The object to be formatted.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 ### found()
 
 > `readonly` **found**: (`response`) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -1198,8 +1128,6 @@ The `ApplicationResponse` object from your route handler.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 ### gatewayTimeout()
 
 > `readonly` **gatewayTimeout**: (`response`) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -1215,8 +1143,6 @@ The `ApplicationResponse` object from your route handler.
 #### Returns
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
-
-response
 
 ### get()
 
@@ -1238,8 +1164,6 @@ The HTTP response header field.
 
 `undefined` \| `string`
 
-response
-
 ### getHeader()
 
 > `readonly` **getHeader**: (`response`, `field`) => `undefined` \| `string`
@@ -1260,8 +1184,6 @@ The HTTP response header field.
 
 `undefined` \| `string`
 
-response
-
 ### gone()
 
 > `readonly` **gone**: (`response`) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -1277,8 +1199,6 @@ The `ApplicationResponse` object from your route handler.
 #### Returns
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
-
-response
 
 ### header()
 
@@ -1300,8 +1220,6 @@ The HTTP response header field.
 
 `undefined` \| `string`
 
-response
-
 ### httpVersionNotSupported()
 
 > `readonly` **httpVersionNotSupported**: (`response`) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -1317,8 +1235,6 @@ The `ApplicationResponse` object from your route handler.
 #### Returns
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
-
-response
 
 ### imATeapot()
 
@@ -1336,8 +1252,6 @@ The `ApplicationResponse` object from your route handler.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 ### imUsed()
 
 > `readonly` **imUsed**: (`response`) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -1353,8 +1267,6 @@ The `ApplicationResponse` object from your route handler.
 #### Returns
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
-
-response
 
 ### insufficientStorage()
 
@@ -1372,8 +1284,6 @@ The `ApplicationResponse` object from your route handler.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 ### internalServerError()
 
 > `readonly` **internalServerError**: (`response`) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -1389,8 +1299,6 @@ The `ApplicationResponse` object from your route handler.
 #### Returns
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
-
-response
 
 ### json()
 
@@ -1420,8 +1328,6 @@ The object to be sent.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 ### jsonp()
 
 > `readonly` **jsonp**: (`response`, `obj`) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -1450,8 +1356,6 @@ The object to be sent.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 ### lengthRequired()
 
 > `readonly` **lengthRequired**: (`response`) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -1467,8 +1371,6 @@ The `ApplicationResponse` object from your route handler.
 #### Returns
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
-
-response
 
 ### link()
 
@@ -1498,8 +1400,6 @@ The links to be added to headers.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 ### linkHeaders()
 
 > `readonly` **linkHeaders**: (`response`, `links`) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -1528,8 +1428,6 @@ The links to be added to headers.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 ### links()
 
 > `readonly` **links**: (`response`, `links`) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -1557,8 +1455,6 @@ The links to be added to headers.
 #### Returns
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
-
-response
 
 ### location()
 
@@ -1591,8 +1487,6 @@ The url for the location to be set to.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 ### locked()
 
 > `readonly` **locked**: (`response`) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -1608,8 +1502,6 @@ The `ApplicationResponse` object from your route handler.
 #### Returns
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
-
-response
 
 ### loopDetected()
 
@@ -1627,8 +1519,6 @@ The `ApplicationResponse` object from your route handler.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 ### methodNotAllowed()
 
 > `readonly` **methodNotAllowed**: (`response`) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -1644,8 +1534,6 @@ The `ApplicationResponse` object from your route handler.
 #### Returns
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
-
-response
 
 ### misdirectedRequest()
 
@@ -1663,8 +1551,6 @@ The `ApplicationResponse` object from your route handler.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 ### movedPermanently()
 
 > `readonly` **movedPermanently**: (`response`) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -1680,8 +1566,6 @@ The `ApplicationResponse` object from your route handler.
 #### Returns
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
-
-response
 
 ### multipleChoices()
 
@@ -1699,8 +1583,6 @@ The `ApplicationResponse` object from your route handler.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 ### multiStatus()
 
 > `readonly` **multiStatus**: (`response`) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -1716,8 +1598,6 @@ The `ApplicationResponse` object from your route handler.
 #### Returns
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
-
-response
 
 ### namedDownload()
 
@@ -1755,8 +1635,6 @@ The callback if an error occurs.
 
 `void`
 
-void
-
 ### networkAuthenticationRequired()
 
 > `readonly` **networkAuthenticationRequired**: (`response`) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -1772,8 +1650,6 @@ The `ApplicationResponse` object from your route handler.
 #### Returns
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
-
-response
 
 ### noContent()
 
@@ -1791,8 +1667,6 @@ The `ApplicationResponse` object from your route handler.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 ### nonAuthoritativeInformation()
 
 > `readonly` **nonAuthoritativeInformation**: (`response`) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -1808,8 +1682,6 @@ The `ApplicationResponse` object from your route handler.
 #### Returns
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
-
-response
 
 ### notAcceptable()
 
@@ -1827,8 +1699,6 @@ The `ApplicationResponse` object from your route handler.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 ### notExtended()
 
 > `readonly` **notExtended**: (`response`) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -1844,8 +1714,6 @@ The `ApplicationResponse` object from your route handler.
 #### Returns
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
-
-response
 
 ### notFound()
 
@@ -1863,8 +1731,6 @@ The `ApplicationResponse` object from your route handler.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 ### notImplemented()
 
 > `readonly` **notImplemented**: (`response`) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -1881,8 +1747,6 @@ The `ApplicationResponse` object from your route handler.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 ### notModified()
 
 > `readonly` **notModified**: (`response`) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -1898,8 +1762,6 @@ The `ApplicationResponse` object from your route handler.
 #### Returns
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
-
-response
 
 ### ok()
 
@@ -1929,8 +1791,6 @@ The `ApplicationResponse` object from your route handler.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 ### payloadTooLarge()
 
 > `readonly` **payloadTooLarge**: (`response`) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -1946,8 +1806,6 @@ The `ApplicationResponse` object from your route handler.
 #### Returns
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
-
-response
 
 ### paymentRequired()
 
@@ -1965,8 +1823,6 @@ The `ApplicationResponse` object from your route handler.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 ### permanentRedirect()
 
 > `readonly` **permanentRedirect**: (`response`) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -1982,8 +1838,6 @@ The `ApplicationResponse` object from your route handler.
 #### Returns
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
-
-response
 
 ### preconditionFailed()
 
@@ -2001,8 +1855,6 @@ The `ApplicationResponse` object from your route handler.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 ### preconditionRequired()
 
 > `readonly` **preconditionRequired**: (`response`) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -2018,8 +1870,6 @@ The `ApplicationResponse` object from your route handler.
 #### Returns
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
-
-response
 
 ### processing()
 
@@ -2037,8 +1887,6 @@ The `ApplicationResponse` object from your route handler.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 ### proxyAuthenticationRequired()
 
 > `readonly` **proxyAuthenticationRequired**: (`response`) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -2055,8 +1903,6 @@ The `ApplicationResponse` object from your route handler.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 ### rangeNotSatisfiable()
 
 > `readonly` **rangeNotSatisfiable**: (`response`) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -2072,8 +1918,6 @@ The `ApplicationResponse` object from your route handler.
 #### Returns
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
-
-response
 
 ### redirect()
 
@@ -2113,8 +1957,6 @@ Optional status code to be sent with the redirect.
 
 `void`
 
-response
-
 ### redirectRequest()
 
 > `readonly` **redirectRequest**: (`response`, `url`, `status`?) => `void`
@@ -2152,8 +1994,6 @@ Optional status code to be sent with the redirect.
 #### Returns
 
 `void`
-
-response
 
 ### redirectResponse()
 
@@ -2193,8 +2033,6 @@ Optional status code to be sent with the redirect.
 
 `void`
 
-response
-
 ### removeCookie()
 
 > `readonly` **removeCookie**: (`response`, `name`, `options`?) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -2218,8 +2056,6 @@ The target cookie options.
 #### Returns
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
-
-response
 
 ### render()
 
@@ -2247,8 +2083,6 @@ Optional callback to the render function.
 
 `void`
 
-response
-
 ### requestHeaderFieldsTooLarge()
 
 > `readonly` **requestHeaderFieldsTooLarge**: (`response`) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -2264,8 +2098,6 @@ The `ApplicationResponse` object from your route handler.
 #### Returns
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
-
-response
 
 ### requestTimeout()
 
@@ -2283,8 +2115,6 @@ The `ApplicationResponse` object from your route handler.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 ### resetContent()
 
 > `readonly` **resetContent**: (`response`) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -2300,8 +2130,6 @@ The `ApplicationResponse` object from your route handler.
 #### Returns
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
-
-response
 
 ### responseType()
 
@@ -2333,8 +2161,6 @@ The response content type.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 ### seeOther()
 
 > `readonly` **seeOther**: (`response`) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -2350,8 +2176,6 @@ The `ApplicationResponse` object from your route handler.
 #### Returns
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
-
-response
 
 ### send()
 
@@ -2380,8 +2204,6 @@ The response body to be sent.
 #### Returns
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
-
-response
 
 ### sendAdvancedFile()
 
@@ -2412,18 +2234,17 @@ dynamic situations. The code backing `response.sendFile()` is actually
 the same code, so HTTP cache support etc is identical.
 
 ```js
-    app.get('/user/:uid/photos/:file', function(req, res){
-      var uid = req.params.uid
-        , file = req.params.file;
-
-      req.user.mayViewFilesFrom(uid, function(yes){
-        if (yes) {
-          response.sendFile('/uploads/' + uid + '/' + file);
-        } else {
-          response.send(403, 'Sorry! you cant see that.');
-        }
-      });
-    });
+application.get('/user/:uid/photos/:file', function(req, res){
+  var uid = req.params.uid
+, file = req.params.file;
+  req.user.mayViewFilesFrom(uid, function(yes){
+if (yes) {
+ response.sendFile('/uploads/' + uid + '/' + file);
+} else {
+ response.send(403, 'Sorry! you cant see that.');
+}
+  });
+});
 ```
 
 #### Parameters
@@ -2441,8 +2262,6 @@ The `ApplicationResponse` object from your route handler.
 #### Returns
 
 `void`
-
-response
 
 ### sendAttachment()
 
@@ -2463,8 +2282,6 @@ The filename for the attachment.
 #### Returns
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
-
-response
 
 ### sendContent()
 
@@ -2494,8 +2311,6 @@ The response body to be sent.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 ### sendFile()
 
 > `readonly` **sendFile**: (`response`, `path`, `callback`?) => `void`
@@ -2518,18 +2333,17 @@ dynamic situations. The code backing `response.sendFile()` is actually
 the same code, so HTTP cache support etc is identical.
 
 ```js
-    app.get('/user/:uid/photos/:file', function(req, res){
-      var uid = req.params.uid
-        , file = req.params.file;
-
-      req.user.mayViewFilesFrom(uid, function(yes){
-        if (yes) {
-          response.sendFile('/uploads/' + uid + '/' + file);
-        } else {
-          response.send(403, 'Sorry! you cant see that.');
-        }
-      });
-    });
+application.get('/user/:uid/photos/:file', function(req, res){
+  var uid = req.params.uid
+, file = req.params.file;
+  req.user.mayViewFilesFrom(uid, function(yes){
+if (yes) {
+ response.sendFile('/uploads/' + uid + '/' + file);
+} else {
+ response.send(403, 'Sorry! you cant see that.');
+}
+  });
+});
 ```
 
 #### Parameters
@@ -2545,8 +2359,6 @@ The `ApplicationResponse` object from your route handler.
 #### Returns
 
 `void`
-
-response
 
 ### sendHeader()
 
@@ -2572,8 +2384,6 @@ The HTTP response header field value.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 ### sendStatus()
 
 > `readonly` **sendStatus**: (`response`, `code`) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -2583,10 +2393,10 @@ Source: http://expressjs.com/4x/api.html#res.sendStatus
 
 Examples:
 ```js
-   response.sendStatus(200); // equivalent to response.status(200).send('OK')
-   response.sendStatus(403); // equivalent to response.status(403).send('Forbidden')
-   response.sendStatus(404); // equivalent to response.status(404).send('Not Found')
-   response.sendStatus(500); // equivalent to response.status(500).send('Internal Server Error')
+response.sendStatus(200); // equivalent to response.status(200).send('OK')
+response.sendStatus(403); // equivalent to response.status(403).send('Forbidden')
+response.sendStatus(404); // equivalent to response.status(404).send('Not Found')
+response.sendStatus(500); // equivalent to response.status(500).send('Internal Server Error')
 ```
 
 #### Parameters
@@ -2603,8 +2413,6 @@ The response status code.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 ### serviceUnavailable()
 
 > `readonly` **serviceUnavailable**: (`response`) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -2620,8 +2428,6 @@ The `ApplicationResponse` object from your route handler.
 #### Returns
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
-
-response
 
 ### set()
 
@@ -2656,8 +2462,6 @@ The HTTP response header field value.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 ### setAttachment()
 
 > `readonly` **setAttachment**: (`response`, `filename`?) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -2677,8 +2481,6 @@ The filename for the attachment.
 #### Returns
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
-
-response
 
 ### setContent()
 
@@ -2710,8 +2512,6 @@ The response content type.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 ### setContentType()
 
 > `readonly` **setContentType**: (`response`, `type`) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -2742,8 +2542,6 @@ The response content type.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 ### setCookie()
 
 > `readonly` **setCookie**: (`response`, `name`, `value`, `options`) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -2772,8 +2570,6 @@ The cookie options.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 #### Example
 
 ```ts
@@ -2782,6 +2578,8 @@ response.cookie('rememberme', '1', { expires: new Date(Date.now() + 900000), htt
 
 // save as above
 response.cookie('rememberme', '1', { maxAge: 900000, httpOnly: true })
+
+@readonly
 ```
 
 ### setHeader()
@@ -2817,8 +2615,6 @@ The HTTP response header field value.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 ### setResponse()
 
 > `readonly` **setResponse**: (`response`, `type`) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -2848,8 +2644,6 @@ The response content type.
 #### Returns
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
-
-response
 
 ### setResponseType()
 
@@ -2881,8 +2675,6 @@ The response content type.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 ### setStatus()
 
 > `readonly` **setStatus**: (`response`, `code`) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -2892,10 +2684,10 @@ Source: http://expressjs.com/4x/api.html#res.sendStatus
 
 Examples:
 ```js
-   response.sendStatus(200); // equivalent to response.status(200).send('OK')
-   response.sendStatus(403); // equivalent to response.status(403).send('Forbidden')
-   response.sendStatus(404); // equivalent to response.status(404).send('Not Found')
-   response.sendStatus(500); // equivalent to response.status(500).send('Internal Server Error')
+response.sendStatus(200); // equivalent to response.status(200).send('OK')
+response.sendStatus(403); // equivalent to response.status(403).send('Forbidden')
+response.sendStatus(404); // equivalent to response.status(404).send('Not Found')
+response.sendStatus(500); // equivalent to response.status(500).send('Internal Server Error')
 ```
 
 #### Parameters
@@ -2911,8 +2703,6 @@ The response status code.
 #### Returns
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
-
-response
 
 ### setType()
 
@@ -2944,8 +2734,6 @@ The response content type.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 ### simpleCookie()
 
 > `readonly` **simpleCookie**: (`response`, `name`, `value`) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -2970,8 +2758,6 @@ The value of the cookie.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 #### Example
 
 ```ts
@@ -2980,6 +2766,8 @@ response.cookie('rememberme', '1', { expires: new Date(Date.now() + 900000), htt
 
 // save as above
 response.cookie('rememberme', '1', { maxAge: 900000, httpOnly: true })
+
+@readonly
 ```
 
 ### status()
@@ -2991,10 +2779,10 @@ Source: http://expressjs.com/4x/api.html#res.sendStatus
 
 Examples:
 ```js
-   response.sendStatus(200); // equivalent to response.status(200).send('OK')
-   response.sendStatus(403); // equivalent to response.status(403).send('Forbidden')
-   response.sendStatus(404); // equivalent to response.status(404).send('Not Found')
-   response.sendStatus(500); // equivalent to response.status(500).send('Internal Server Error')
+response.sendStatus(200); // equivalent to response.status(200).send('OK')
+response.sendStatus(403); // equivalent to response.status(403).send('Forbidden')
+response.sendStatus(404); // equivalent to response.status(404).send('Not Found')
+response.sendStatus(500); // equivalent to response.status(500).send('Internal Server Error')
 ```
 
 #### Parameters
@@ -3010,8 +2798,6 @@ The response status code.
 #### Returns
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
-
-response
 
 ### switchingProtocols()
 
@@ -3029,8 +2815,6 @@ The `ApplicationResponse` object from your route handler.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 ### temporaryRedirect()
 
 > `readonly` **temporaryRedirect**: (`response`) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -3046,8 +2830,6 @@ The `ApplicationResponse` object from your route handler.
 #### Returns
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
-
-response
 
 ### tooEarly()
 
@@ -3065,8 +2847,6 @@ The `ApplicationResponse` object from your route handler.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 ### tooManyRequests()
 
 > `readonly` **tooManyRequests**: (`response`) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -3082,8 +2862,6 @@ The `ApplicationResponse` object from your route handler.
 #### Returns
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
-
-response
 
 ### type()
 
@@ -3115,8 +2893,6 @@ The response content type.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 ### unauthorized()
 
 > `readonly` **unauthorized**: (`response`) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -3132,8 +2908,6 @@ The `ApplicationResponse` object from your route handler.
 #### Returns
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
-
-response
 
 ### unavailableForLegalReasons()
 
@@ -3151,8 +2925,6 @@ The `ApplicationResponse` object from your route handler.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 ### unprocessableEntity()
 
 > `readonly` **unprocessableEntity**: (`response`) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -3168,8 +2940,6 @@ The `ApplicationResponse` object from your route handler.
 #### Returns
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
-
-response
 
 ### unsupportedMediaType()
 
@@ -3187,8 +2957,6 @@ The `ApplicationResponse` object from your route handler.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 ### upgradeRequired()
 
 > `readonly` **upgradeRequired**: (`response`) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -3204,8 +2972,6 @@ The `ApplicationResponse` object from your route handler.
 #### Returns
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
-
-response
 
 ### upload()
 
@@ -3229,18 +2995,17 @@ dynamic situations. The code backing `response.sendFile()` is actually
 the same code, so HTTP cache support etc is identical.
 
 ```js
-    app.get('/user/:uid/photos/:file', function(req, res){
-      var uid = req.params.uid
-        , file = req.params.file;
-
-      req.user.mayViewFilesFrom(uid, function(yes){
-        if (yes) {
-          response.sendFile('/uploads/' + uid + '/' + file);
-        } else {
-          response.send(403, 'Sorry! you cant see that.');
-        }
-      });
-    });
+application.get('/user/:uid/photos/:file', function(req, res){
+  var uid = req.params.uid
+, file = req.params.file;
+  req.user.mayViewFilesFrom(uid, function(yes){
+if (yes) {
+ response.sendFile('/uploads/' + uid + '/' + file);
+} else {
+ response.send(403, 'Sorry! you cant see that.');
+}
+  });
+});
 ```
 
 #### Parameters
@@ -3256,8 +3021,6 @@ The `ApplicationResponse` object from your route handler.
 #### Returns
 
 `void`
-
-response
 
 ### uploadFile()
 
@@ -3281,18 +3044,17 @@ dynamic situations. The code backing `response.sendFile()` is actually
 the same code, so HTTP cache support etc is identical.
 
 ```js
-    app.get('/user/:uid/photos/:file', function(req, res){
-      var uid = req.params.uid
-        , file = req.params.file;
-
-      req.user.mayViewFilesFrom(uid, function(yes){
-        if (yes) {
-          response.sendFile('/uploads/' + uid + '/' + file);
-        } else {
-          response.send(403, 'Sorry! you cant see that.');
-        }
-      });
-    });
+application.get('/user/:uid/photos/:file', function(req, res){
+  var uid = req.params.uid
+, file = req.params.file;
+  req.user.mayViewFilesFrom(uid, function(yes){
+if (yes) {
+ response.sendFile('/uploads/' + uid + '/' + file);
+} else {
+ response.send(403, 'Sorry! you cant see that.');
+}
+  });
+});
 ```
 
 #### Parameters
@@ -3308,8 +3070,6 @@ The `ApplicationResponse` object from your route handler.
 #### Returns
 
 `void`
-
-response
 
 ### uriTooLong()
 
@@ -3327,8 +3087,6 @@ The `ApplicationResponse` object from your route handler.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 ### useProxy()
 
 > `readonly` **useProxy**: (`response`) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -3345,8 +3103,6 @@ The `ApplicationResponse` object from your route handler.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 ### variantAlsoNegotiates()
 
 > `readonly` **variantAlsoNegotiates**: (`response`) => `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
@@ -3362,8 +3118,6 @@ The `ApplicationResponse` object from your route handler.
 #### Returns
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
-
-response
 
 ### vary()
 
@@ -3389,8 +3143,6 @@ The header.
 
 `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>
 
-response
-
 ## Defined in
 
-[utilities/exports/ResponseUtil.ts:16](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/utilities/exports/ResponseUtil.ts#L16)
+[utilities/exports/ResponseUtil.ts:16](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/utilities/exports/ResponseUtil.ts#L16)

@@ -1,4 +1,4 @@
-[Jova.js by Bracketed Softworks v1.0.1](../wiki/modules) / [types](../wiki/types) / ApplicationRoute
+[Jova.js by Bracketed Softworks v1.0.2](../wiki/modules) / [types](../wiki/types) / ApplicationRoute
 
 # Class: ApplicationRoute
 
@@ -24,7 +24,7 @@ Creates an instance of ApplicationRoute.
 
 #### Defined in
 
-[registry/types/Routes/AppRouteType.ts:32](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/registry/types/Routes/AppRouteType.ts#L32)
+[registry/types/Routes/AppRouteType.ts:31](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/registry/types/Routes/AppRouteType.ts#L31)
 
 ## Methods
 
@@ -60,7 +60,7 @@ Gets the Routes's Details.
 
 #### Defined in
 
-[registry/types/Routes/AppRouteType.ts:155](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/registry/types/Routes/AppRouteType.ts#L155)
+[registry/types/Routes/AppRouteType.ts:147](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/registry/types/Routes/AppRouteType.ts#L147)
 
 ***
 
@@ -92,7 +92,7 @@ this.setHandler(this.run)
 
 #### Defined in
 
-[registry/types/Routes/AppRouteType.ts:75](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/registry/types/Routes/AppRouteType.ts#L75)
+[registry/types/Routes/AppRouteType.ts:71](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/registry/types/Routes/AppRouteType.ts#L71)
 
 ***
 
@@ -124,7 +124,7 @@ this.setMethod(Methods.GET)
 
 #### Defined in
 
-[registry/types/Routes/AppRouteType.ts:61](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/registry/types/Routes/AppRouteType.ts#L61)
+[registry/types/Routes/AppRouteType.ts:58](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/registry/types/Routes/AppRouteType.ts#L58)
 
 ***
 
@@ -156,7 +156,7 @@ this.setRequiredHeaders(['Authorisation', 'Cookie'])
 
 #### Defined in
 
-[registry/types/Routes/AppRouteType.ts:118](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/registry/types/Routes/AppRouteType.ts#L118)
+[registry/types/Routes/AppRouteType.ts:112](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/registry/types/Routes/AppRouteType.ts#L112)
 
 ***
 
@@ -192,7 +192,7 @@ this.setRouteMiddlewares(['authorisationMiddleware'])
 
 #### Defined in
 
-[registry/types/Routes/AppRouteType.ts:93](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/registry/types/Routes/AppRouteType.ts#L93)
+[registry/types/Routes/AppRouteType.ts:88](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/registry/types/Routes/AppRouteType.ts#L88)
 
 ***
 
@@ -226,7 +226,7 @@ this.setRouteName('/api/astronauts')
 
 #### Defined in
 
-[registry/types/Routes/AppRouteType.ts:47](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/registry/types/Routes/AppRouteType.ts#L47)
+[registry/types/Routes/AppRouteType.ts:45](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/registry/types/Routes/AppRouteType.ts#L45)
 
 ***
 
@@ -258,4 +258,4 @@ this.useBasePathOverride('/api/iss')
 
 #### Defined in
 
-[registry/types/Routes/AppRouteType.ts:132](https://github.com/Bracketed/jova.js/blob/2f92fdba02fb19f5694e65f757c95f41b8415e1b/src/registry/types/Routes/AppRouteType.ts#L132)
+[registry/types/Routes/AppRouteType.ts:125](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/registry/types/Routes/AppRouteType.ts#L125)

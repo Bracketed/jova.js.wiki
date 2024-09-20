@@ -1,4 +1,4 @@
-[Jova.js by Bracketed Softworks v1.0.1](../wiki/modules) / types/config/jovaPathOptions
+[Jova.js by Bracketed Softworks v1.0.2](../wiki/modules) / types/config/jovaPathOptions
 
 # types/config/jovaPathOptions
 
