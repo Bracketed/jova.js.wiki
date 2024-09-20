@@ -22,7 +22,7 @@ Folder where your event listeners are contained.
 
 #### Defined in
 
-[types/config/jovaPathOptions.ts:28](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/config/jovaPathOptions.ts#L28)
+[types/config/jovaPathOptions.ts:28](https://github.com/Bracketed/jova.js/blob/31baaa9181d18ae3c661bcdecdf58764afecd051/src/types/config/jovaPathOptions.ts#L28)
 
 ***
 
@@ -40,7 +40,7 @@ Folder where your middlewares are contained.
 
 #### Defined in
 
-[types/config/jovaPathOptions.ts:21](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/config/jovaPathOptions.ts#L21)
+[types/config/jovaPathOptions.ts:21](https://github.com/Bracketed/jova.js/blob/31baaa9181d18ae3c661bcdecdf58764afecd051/src/types/config/jovaPathOptions.ts#L21)
 
 ***
 
@@ -58,4 +58,4 @@ Folder where your routes are contained.
 
 #### Defined in
 
-[types/config/jovaPathOptions.ts:14](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/config/jovaPathOptions.ts#L14)
+[types/config/jovaPathOptions.ts:14](https://github.com/Bracketed/jova.js/blob/31baaa9181d18ae3c661bcdecdf58764afecd051/src/types/config/jovaPathOptions.ts#L14)

@@ -14,4 +14,4 @@
 
 ## Defined in
 
-[registry/types/Events/EventHandlerType.ts:1](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/registry/types/Events/EventHandlerType.ts#L1)
+[registry/types/Events/EventHandlerType.ts:1](https://github.com/Bracketed/jova.js/blob/31baaa9181d18ae3c661bcdecdf58764afecd051/src/registry/types/Events/EventHandlerType.ts#L1)

@@ -22,7 +22,7 @@ The redis database to to use for your redis config, default `0`.
 
 #### Defined in
 
-[types/config/rateLimitDatabaseOptionsObject.ts:38](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/config/rateLimitDatabaseOptionsObject.ts#L38)
+[types/config/rateLimitDatabaseOptionsObject.ts:38](https://github.com/Bracketed/jova.js/blob/31baaa9181d18ae3c661bcdecdf58764afecd051/src/types/config/rateLimitDatabaseOptionsObject.ts#L38)
 
 ***
 
@@ -34,7 +34,7 @@ The host ip or hostname of your redis server.
 
 #### Defined in
 
-[types/config/rateLimitDatabaseOptionsObject.ts:19](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/config/rateLimitDatabaseOptionsObject.ts#L19)
+[types/config/rateLimitDatabaseOptionsObject.ts:19](https://github.com/Bracketed/jova.js/blob/31baaa9181d18ae3c661bcdecdf58764afecd051/src/types/config/rateLimitDatabaseOptionsObject.ts#L19)
 
 ***
 
@@ -46,7 +46,7 @@ The username to log into your redis server with, optional but can be configured 
 
 #### Defined in
 
-[types/config/rateLimitDatabaseOptionsObject.ts:31](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/config/rateLimitDatabaseOptionsObject.ts#L31)
+[types/config/rateLimitDatabaseOptionsObject.ts:31](https://github.com/Bracketed/jova.js/blob/31baaa9181d18ae3c661bcdecdf58764afecd051/src/types/config/rateLimitDatabaseOptionsObject.ts#L31)
 
 ***
 
@@ -64,7 +64,7 @@ The port number for your redis server.
 
 #### Defined in
 
-[types/config/rateLimitDatabaseOptionsObject.ts:13](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/config/rateLimitDatabaseOptionsObject.ts#L13)
+[types/config/rateLimitDatabaseOptionsObject.ts:13](https://github.com/Bracketed/jova.js/blob/31baaa9181d18ae3c661bcdecdf58764afecd051/src/types/config/rateLimitDatabaseOptionsObject.ts#L13)
 
 ***
 
@@ -76,4 +76,4 @@ The username to log into your redis server with, optional but can be configured 
 
 #### Defined in
 
-[types/config/rateLimitDatabaseOptionsObject.ts:25](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/config/rateLimitDatabaseOptionsObject.ts#L25)
+[types/config/rateLimitDatabaseOptionsObject.ts:25](https://github.com/Bracketed/jova.js/blob/31baaa9181d18ae3c661bcdecdf58764afecd051/src/types/config/rateLimitDatabaseOptionsObject.ts#L25)

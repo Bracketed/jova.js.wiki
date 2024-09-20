@@ -10,7 +10,7 @@
 
 #### Defined in
 
-[types/http/ContentTypes.ts:6](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/http/ContentTypes.ts#L6)
+[types/http/ContentTypes.ts:6](https://github.com/Bracketed/jova.js/blob/31baaa9181d18ae3c661bcdecdf58764afecd051/src/types/http/ContentTypes.ts#L6)
 
 ***
 
@@ -20,7 +20,7 @@
 
 #### Defined in
 
-[types/http/ContentTypes.ts:7](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/http/ContentTypes.ts#L7)
+[types/http/ContentTypes.ts:7](https://github.com/Bracketed/jova.js/blob/31baaa9181d18ae3c661bcdecdf58764afecd051/src/types/http/ContentTypes.ts#L7)
 
 ***
 
@@ -30,7 +30,7 @@
 
 #### Defined in
 
-[types/http/ContentTypes.ts:13](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/http/ContentTypes.ts#L13)
+[types/http/ContentTypes.ts:13](https://github.com/Bracketed/jova.js/blob/31baaa9181d18ae3c661bcdecdf58764afecd051/src/types/http/ContentTypes.ts#L13)
 
 ***
 
@@ -40,7 +40,7 @@
 
 #### Defined in
 
-[types/http/ContentTypes.ts:4](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/http/ContentTypes.ts#L4)
+[types/http/ContentTypes.ts:4](https://github.com/Bracketed/jova.js/blob/31baaa9181d18ae3c661bcdecdf58764afecd051/src/types/http/ContentTypes.ts#L4)
 
 ***
 
@@ -50,7 +50,7 @@
 
 #### Defined in
 
-[types/http/ContentTypes.ts:9](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/http/ContentTypes.ts#L9)
+[types/http/ContentTypes.ts:9](https://github.com/Bracketed/jova.js/blob/31baaa9181d18ae3c661bcdecdf58764afecd051/src/types/http/ContentTypes.ts#L9)
 
 ***
 
@@ -60,7 +60,7 @@
 
 #### Defined in
 
-[types/http/ContentTypes.ts:14](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/http/ContentTypes.ts#L14)
+[types/http/ContentTypes.ts:14](https://github.com/Bracketed/jova.js/blob/31baaa9181d18ae3c661bcdecdf58764afecd051/src/types/http/ContentTypes.ts#L14)
 
 ***
 
@@ -70,7 +70,7 @@
 
 #### Defined in
 
-[types/http/ContentTypes.ts:2](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/http/ContentTypes.ts#L2)
+[types/http/ContentTypes.ts:2](https://github.com/Bracketed/jova.js/blob/31baaa9181d18ae3c661bcdecdf58764afecd051/src/types/http/ContentTypes.ts#L2)
 
 ***
 
@@ -80,7 +80,7 @@
 
 #### Defined in
 
-[types/http/ContentTypes.ts:19](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/http/ContentTypes.ts#L19)
+[types/http/ContentTypes.ts:19](https://github.com/Bracketed/jova.js/blob/31baaa9181d18ae3c661bcdecdf58764afecd051/src/types/http/ContentTypes.ts#L19)
 
 ***
 
@@ -90,7 +90,7 @@
 
 #### Defined in
 
-[types/http/ContentTypes.ts:18](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/http/ContentTypes.ts#L18)
+[types/http/ContentTypes.ts:18](https://github.com/Bracketed/jova.js/blob/31baaa9181d18ae3c661bcdecdf58764afecd051/src/types/http/ContentTypes.ts#L18)
 
 ***
 
@@ -100,7 +100,7 @@
 
 #### Defined in
 
-[types/http/ContentTypes.ts:8](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/http/ContentTypes.ts#L8)
+[types/http/ContentTypes.ts:8](https://github.com/Bracketed/jova.js/blob/31baaa9181d18ae3c661bcdecdf58764afecd051/src/types/http/ContentTypes.ts#L8)
 
 ***
 
@@ -110,7 +110,7 @@
 
 #### Defined in
 
-[types/http/ContentTypes.ts:11](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/http/ContentTypes.ts#L11)
+[types/http/ContentTypes.ts:11](https://github.com/Bracketed/jova.js/blob/31baaa9181d18ae3c661bcdecdf58764afecd051/src/types/http/ContentTypes.ts#L11)
 
 ***
 
@@ -120,7 +120,7 @@
 
 #### Defined in
 
-[types/http/ContentTypes.ts:20](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/http/ContentTypes.ts#L20)
+[types/http/ContentTypes.ts:20](https://github.com/Bracketed/jova.js/blob/31baaa9181d18ae3c661bcdecdf58764afecd051/src/types/http/ContentTypes.ts#L20)
 
 ***
 
@@ -130,7 +130,7 @@
 
 #### Defined in
 
-[types/http/ContentTypes.ts:10](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/http/ContentTypes.ts#L10)
+[types/http/ContentTypes.ts:10](https://github.com/Bracketed/jova.js/blob/31baaa9181d18ae3c661bcdecdf58764afecd051/src/types/http/ContentTypes.ts#L10)
 
 ***
 
@@ -140,7 +140,7 @@
 
 #### Defined in
 
-[types/http/ContentTypes.ts:15](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/http/ContentTypes.ts#L15)
+[types/http/ContentTypes.ts:15](https://github.com/Bracketed/jova.js/blob/31baaa9181d18ae3c661bcdecdf58764afecd051/src/types/http/ContentTypes.ts#L15)
 
 ***
 
@@ -150,7 +150,7 @@
 
 #### Defined in
 
-[types/http/ContentTypes.ts:16](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/http/ContentTypes.ts#L16)
+[types/http/ContentTypes.ts:16](https://github.com/Bracketed/jova.js/blob/31baaa9181d18ae3c661bcdecdf58764afecd051/src/types/http/ContentTypes.ts#L16)
 
 ***
 
@@ -160,7 +160,7 @@
 
 #### Defined in
 
-[types/http/ContentTypes.ts:3](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/http/ContentTypes.ts#L3)
+[types/http/ContentTypes.ts:3](https://github.com/Bracketed/jova.js/blob/31baaa9181d18ae3c661bcdecdf58764afecd051/src/types/http/ContentTypes.ts#L3)
 
 ***
 
@@ -170,7 +170,7 @@
 
 #### Defined in
 
-[types/http/ContentTypes.ts:21](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/http/ContentTypes.ts#L21)
+[types/http/ContentTypes.ts:21](https://github.com/Bracketed/jova.js/blob/31baaa9181d18ae3c661bcdecdf58764afecd051/src/types/http/ContentTypes.ts#L21)
 
 ***
 
@@ -180,7 +180,7 @@
 
 #### Defined in
 
-[types/http/ContentTypes.ts:22](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/http/ContentTypes.ts#L22)
+[types/http/ContentTypes.ts:22](https://github.com/Bracketed/jova.js/blob/31baaa9181d18ae3c661bcdecdf58764afecd051/src/types/http/ContentTypes.ts#L22)
 
 ***
 
@@ -190,7 +190,7 @@
 
 #### Defined in
 
-[types/http/ContentTypes.ts:17](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/http/ContentTypes.ts#L17)
+[types/http/ContentTypes.ts:17](https://github.com/Bracketed/jova.js/blob/31baaa9181d18ae3c661bcdecdf58764afecd051/src/types/http/ContentTypes.ts#L17)
 
 ***
 
@@ -200,7 +200,7 @@
 
 #### Defined in
 
-[types/http/ContentTypes.ts:5](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/http/ContentTypes.ts#L5)
+[types/http/ContentTypes.ts:5](https://github.com/Bracketed/jova.js/blob/31baaa9181d18ae3c661bcdecdf58764afecd051/src/types/http/ContentTypes.ts#L5)
 
 ***
 
@@ -210,4 +210,4 @@
 
 #### Defined in
 
-[types/http/ContentTypes.ts:12](https://github.com/Bracketed/jova.js/blob/0c2666a6f1f448bbd70816de9ef29b9c5bc32b5e/src/types/http/ContentTypes.ts#L12)
+[types/http/ContentTypes.ts:12](https://github.com/Bracketed/jova.js/blob/31baaa9181d18ae3c661bcdecdf58764afecd051/src/types/http/ContentTypes.ts#L12)
