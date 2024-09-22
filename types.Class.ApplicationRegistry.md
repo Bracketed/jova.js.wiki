@@ -24,7 +24,7 @@ Creates Registry a instance.
 
 #### Defined in
 
-[registry/Registry.ts:33](https://github.com/Bracketed/jova.js/blob/eb02d8d647d84b11316f73b925b7156c0e5191f0/src/registry/Registry.ts#L33)
+[registry/Registry.ts:33](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/registry/Registry.ts#L33)
 
 ## Methods
 
@@ -40,7 +40,7 @@ Clear all registries.
 
 #### Defined in
 
-[registry/Registry.ts:166](https://github.com/Bracketed/jova.js/blob/eb02d8d647d84b11316f73b925b7156c0e5191f0/src/registry/Registry.ts#L166)
+[registry/Registry.ts:166](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/registry/Registry.ts#L166)
 
 ***
 
@@ -56,7 +56,7 @@ Gets all the routes currently attached to the registry.
 
 #### Defined in
 
-[registry/Registry.ts:126](https://github.com/Bracketed/jova.js/blob/eb02d8d647d84b11316f73b925b7156c0e5191f0/src/registry/Registry.ts#L126)
+[registry/Registry.ts:126](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/registry/Registry.ts#L126)
 
 ***
 
@@ -72,7 +72,7 @@ Gets all the middlewares currently attached to the registry.
 
 #### Defined in
 
-[registry/Registry.ts:145](https://github.com/Bracketed/jova.js/blob/eb02d8d647d84b11316f73b925b7156c0e5191f0/src/registry/Registry.ts#L145)
+[registry/Registry.ts:145](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/registry/Registry.ts#L145)
 
 ***
 
@@ -88,7 +88,7 @@ Gets all the routes currently attached to the registry.
 
 #### Defined in
 
-[registry/Registry.ts:102](https://github.com/Bracketed/jova.js/blob/eb02d8d647d84b11316f73b925b7156c0e5191f0/src/registry/Registry.ts#L102)
+[registry/Registry.ts:102](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/registry/Registry.ts#L102)
 
 ***
 
@@ -118,7 +118,7 @@ return registry.registerApplicationEvent((event) =>
 
 #### Defined in
 
-[registry/Registry.ts:68](https://github.com/Bracketed/jova.js/blob/eb02d8d647d84b11316f73b925b7156c0e5191f0/src/registry/Registry.ts#L68)
+[registry/Registry.ts:68](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/registry/Registry.ts#L68)
 
 ***
 
@@ -149,13 +149,13 @@ return registry.registerApplicationMiddleware((middleware) =>
 
 #### Defined in
 
-[registry/Registry.ts:89](https://github.com/Bracketed/jova.js/blob/eb02d8d647d84b11316f73b925b7156c0e5191f0/src/registry/Registry.ts#L89)
+[registry/Registry.ts:89](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/registry/Registry.ts#L89)
 
 ***
 
-### registerApplicationRoute()
+### registerApplicationRoutes()
 
-> **registerApplicationRoute**(`configureRoute`): [`ApplicationRoute`](../wiki/types.Class.ApplicationRoute)
+> **registerApplicationRoutes**(`configureRoute`): [`ApplicationRoute`](../wiki/types.Class.ApplicationRoute)
 
 Register an app route to the registry, does not work if the Jova App has already been initialised, but will work if the app has not.
 
@@ -170,7 +170,7 @@ Register an app route to the registry, does not work if the Jova App has already
 #### Example
 
 ```ts
-return registry.registerApplicationRoute((route) =>
+return registry.registerApplicationRoutes((route) =>
 		route //
 			.setRouteName('')
 			.setMethod(Methods.GET)
@@ -180,4 +180,4 @@ return registry.registerApplicationRoute((route) =>
 
 #### Defined in
 
-[registry/Registry.ts:50](https://github.com/Bracketed/jova.js/blob/eb02d8d647d84b11316f73b925b7156c0e5191f0/src/registry/Registry.ts#L50)
+[registry/Registry.ts:50](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/registry/Registry.ts#L50)

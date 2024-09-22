@@ -4,7 +4,11 @@
 
 ## Index
 
-### Variables
+### Classes
 
-- [request](../wiki/utilities.Variable.request)
-- [response](../wiki/utilities.Variable.response)
+- [request](../wiki/utilities.Class.request)
+- [response](../wiki/utilities.Class.response)
+
+### Interfaces
+
+- [UtilitiesType](../wiki/utilities.Interface.UtilitiesType)

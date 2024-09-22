@@ -10,6 +10,9 @@
 - [ApplicationMiddleware](../wiki/types.Class.ApplicationMiddleware)
 - [ApplicationRegistry](../wiki/types.Class.ApplicationRegistry)
 - [ApplicationRoute](../wiki/types.Class.ApplicationRoute)
+- [EventController](../wiki/types.Class.EventController)
+- [MiddlewareController](../wiki/types.Class.MiddlewareController)
+- [RouteController](../wiki/types.Class.RouteController)
 
 ### Type Aliases
 
