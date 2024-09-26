@@ -1,4 +1,4 @@
-[Jova.js by Bracketed Softworks v1.0.2](../wiki/modules) / [types](../wiki/types) / EventHandler
+[Jova.js by Bracketed Softworks v1.5.0](../wiki/modules) / [types](../wiki/types) / EventHandler
 
 # Type Alias: EventHandler()
 
@@ -14,4 +14,4 @@
 
 ## Defined in
 
-[registry/types/Events/EventHandlerType.ts:1](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/registry/types/Events/EventHandlerType.ts#L1)
+[registry/types/Events/EventHandlerType.ts:1](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/registry/types/Events/EventHandlerType.ts#L1)

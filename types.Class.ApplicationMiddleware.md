@@ -1,4 +1,4 @@
-[Jova.js by Bracketed Softworks v1.0.2](../wiki/modules) / [types](../wiki/types) / ApplicationMiddleware
+[Jova.js by Bracketed Softworks v1.5.0](../wiki/modules) / [types](../wiki/types) / ApplicationMiddleware
 
 # Class: ApplicationMiddleware
 
@@ -42,7 +42,7 @@ Gets the Middleware's Details.
 
 #### Defined in
 
-[registry/types/Middlewares/AppMiddlewareType.ts:68](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/registry/types/Middlewares/AppMiddlewareType.ts#L68)
+[registry/types/Middlewares/AppMiddlewareType.ts:67](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/registry/types/Middlewares/AppMiddlewareType.ts#L67)
 
 ***
 
@@ -74,7 +74,7 @@ this.runOnAllRoutes(false)
 
 #### Defined in
 
-[registry/types/Middlewares/AppMiddlewareType.ts:58](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/registry/types/Middlewares/AppMiddlewareType.ts#L58)
+[registry/types/Middlewares/AppMiddlewareType.ts:57](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/registry/types/Middlewares/AppMiddlewareType.ts#L57)
 
 ***
 
@@ -106,7 +106,7 @@ this.setHandler(this.run)
 
 #### Defined in
 
-[registry/types/Middlewares/AppMiddlewareType.ts:45](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/registry/types/Middlewares/AppMiddlewareType.ts#L45)
+[registry/types/Middlewares/AppMiddlewareType.ts:44](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/registry/types/Middlewares/AppMiddlewareType.ts#L44)
 
 ***
 
@@ -118,7 +118,7 @@ Set the name of your middleware, this is used to enable the middleware in certai
 
 #### Parameters
 
-• **name**: `string`
+• **name**: `undefined` \| `string`
 
 #### Returns
 
@@ -138,4 +138,4 @@ this.setMiddlewareName('authorisationMiddleware')
 
 #### Defined in
 
-[registry/types/Middlewares/AppMiddlewareType.ts:31](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/registry/types/Middlewares/AppMiddlewareType.ts#L31)
+[registry/types/Middlewares/AppMiddlewareType.ts:30](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/registry/types/Middlewares/AppMiddlewareType.ts#L30)

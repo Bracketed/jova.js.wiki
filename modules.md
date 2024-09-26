@@ -1,4 +1,4 @@
-# Jova.js by Bracketed Softworks v1.0.2
+# Jova.js by Bracketed Softworks v1.5.0
 
 ## Modules
 
@@ -21,5 +21,7 @@
 - [types/http/Languages](../wiki/types.http.Languages)
 - [types/http/RequestMethods](../wiki/types.http.RequestMethods)
 - [types/http/ResponseCodes](../wiki/types.http.ResponseCodes)
-- [types/JovaEvents](../wiki/types.JovaEvents)
+- [types/jova/Events](../wiki/types.jova.Events)
+- [types/registry/EventListenerOptions](../wiki/types.registry.EventListenerOptions)
+- [types/registry/MiddlewareOptions](../wiki/types.registry.MiddlewareOptions)
 - [utilities](../wiki/utilities)

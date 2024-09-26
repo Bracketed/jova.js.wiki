@@ -1,16 +1,22 @@
-[Jova.js by Bracketed Softworks v1.0.2](../wiki/modules) / [types](../wiki/types) / EventController
+[Jova.js by Bracketed Softworks v1.5.0](../wiki/modules) / [types](../wiki/types) / EventController
 
 # Class: EventController
+
+The Event Controller, The base class for `Event` which is used in event files.
+
+ EventController
 
 ## Constructors
 
 ### new EventController()
 
-> **new EventController**(`application`, `logger`, `utilities`): [`EventController`](../wiki/types.Class.EventController)
+> **new EventController**(`application`, `container`, `logger`, `utilities`): [`EventController`](../wiki/types.Class.EventController)
 
 #### Parameters
 
 • **application**: `Express`
+
+• **container**: [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\> & `Locals`
 
 • **logger**: `Logger`
 
@@ -22,61 +28,19 @@
 
 #### Defined in
 
-[registry/types/Events/BaseEventType.ts:11](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/registry/types/Events/BaseEventType.ts#L11)
-
-## Properties
-
-### application
-
-> `readonly` **application**: `Express`
-
-#### Defined in
-
-[registry/types/Events/BaseEventType.ts:7](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/registry/types/Events/BaseEventType.ts#L7)
-
-***
-
-### logger
-
-> `readonly` **logger**: `Logger`
-
-#### Defined in
-
-[registry/types/Events/BaseEventType.ts:8](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/registry/types/Events/BaseEventType.ts#L8)
-
-***
-
-### utilities
-
-> `readonly` **utilities**: [`UtilitiesType`](../wiki/utilities.Interface.UtilitiesType)
-
-#### Defined in
-
-[registry/types/Events/BaseEventType.ts:9](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/registry/types/Events/BaseEventType.ts#L9)
+[registry/types/Events/BaseEventType.ts:29](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/registry/types/Events/BaseEventType.ts#L29)
 
 ## Methods
-
-### registerApplicationEvent()
-
-> **registerApplicationEvent**(`_registry`): [`ApplicationListener`](../wiki/types.Class.ApplicationListener)
-
-#### Parameters
-
-• **\_registry**: [`ApplicationRegistry`](../wiki/types.Class.ApplicationRegistry)
-
-#### Returns
-
-[`ApplicationListener`](../wiki/types.Class.ApplicationListener)
-
-#### Defined in
-
-[registry/types/Events/BaseEventType.ts:21](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/registry/types/Events/BaseEventType.ts#L21)
-
-***
 
 ### run()
 
 > **run**(...`_args`): `any`
+
+The run function for this event, this function cannot be redefined to use another name, but only the content within the function.
+
+For listeners listening on `ApplicationEvent.ALL`, the first parameter is the event that was emitted, followed by any argument for that event.
+
+Placeholder run function if nothing is defined:
 
 #### Parameters
 
@@ -86,6 +50,41 @@
 
 `any`
 
+#### Example
+
+```ts
+return;
+
+@public
+```
+
 #### Defined in
 
-[registry/types/Events/BaseEventType.ts:17](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/registry/types/Events/BaseEventType.ts#L17)
+[registry/types/Events/BaseEventType.ts:55](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/registry/types/Events/BaseEventType.ts#L55)
+
+***
+
+### setApplicationEventOptions()
+
+> **setApplicationEventOptions**(): [`EventListenerOptions`](../wiki/types.registry.EventListenerOptions.Interface.EventListenerOptions)
+
+Set the details for this event.
+
+#### Returns
+
+[`EventListenerOptions`](../wiki/types.registry.EventListenerOptions.Interface.EventListenerOptions)
+
+#### Example
+
+```ts
+// Default Event Config
+return {
+		type: ApplicationEvent.ALL,
+};
+
+@public
+```
+
+#### Defined in
+
+[registry/types/Events/BaseEventType.ts:70](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/registry/types/Events/BaseEventType.ts#L70)

@@ -1,4 +1,4 @@
-[Jova.js by Bracketed Softworks v1.0.2](../wiki/modules) / types
+[Jova.js by Bracketed Softworks v1.5.0](../wiki/modules) / types
 
 # types
 
@@ -24,7 +24,7 @@
 
 ### ApplicationEvent
 
-Re-exports [ApplicationEvent](../wiki/types.JovaEvents.Enumeration.ApplicationEvent)
+Re-exports [ApplicationEvent](../wiki/types.jova.Events.Enumeration.ApplicationEvent)
 
 ***
 
@@ -49,6 +49,12 @@ Re-exports [DownloadOptions](../wiki/types.express.DownloadOptions.Interface.Dow
 ### Encoder
 
 Re-exports [Encoder](../wiki/types.http.Encoders.Enumeration.Encoder)
+
+***
+
+### EventListenerOptions
+
+Re-exports [EventListenerOptions](../wiki/types.registry.EventListenerOptions.Interface.EventListenerOptions)
 
 ***
 
@@ -103,6 +109,12 @@ Re-exports [Language](../wiki/types.http.Languages.Enumeration.Language)
 ### Methods
 
 Re-exports [Methods](../wiki/types.http.RequestMethods.Enumeration.Methods)
+
+***
+
+### MiddlewareOptions
+
+Re-exports [MiddlewareOptions](../wiki/types.registry.MiddlewareOptions.Interface.MiddlewareOptions)
 
 ***
 

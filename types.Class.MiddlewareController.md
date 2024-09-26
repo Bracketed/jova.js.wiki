@@ -1,16 +1,22 @@
-[Jova.js by Bracketed Softworks v1.0.2](../wiki/modules) / [types](../wiki/types) / MiddlewareController
+[Jova.js by Bracketed Softworks v1.5.0](../wiki/modules) / [types](../wiki/types) / MiddlewareController
 
 # Class: MiddlewareController
+
+The Middleware Controller, The base class for `Middleware` which is used in middleware files.
+
+ MiddlewareController
 
 ## Constructors
 
 ### new MiddlewareController()
 
-> **new MiddlewareController**(`application`, `logger`, `utilities`): [`MiddlewareController`](../wiki/types.Class.MiddlewareController)
+> **new MiddlewareController**(`application`, `container`, `logger`, `utilities`): [`MiddlewareController`](../wiki/types.Class.MiddlewareController)
 
 #### Parameters
 
 • **application**: `Express`
+
+• **container**: [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\> & `Locals`
 
 • **logger**: `Logger`
 
@@ -22,61 +28,17 @@
 
 #### Defined in
 
-[registry/types/Middlewares/BaseMiddlewareType.ts:17](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/registry/types/Middlewares/BaseMiddlewareType.ts#L17)
-
-## Properties
-
-### application
-
-> `readonly` **application**: `Express`
-
-#### Defined in
-
-[registry/types/Middlewares/BaseMiddlewareType.ts:13](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/registry/types/Middlewares/BaseMiddlewareType.ts#L13)
-
-***
-
-### logger
-
-> `readonly` **logger**: `Logger`
-
-#### Defined in
-
-[registry/types/Middlewares/BaseMiddlewareType.ts:14](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/registry/types/Middlewares/BaseMiddlewareType.ts#L14)
-
-***
-
-### utilities
-
-> `readonly` **utilities**: [`UtilitiesType`](../wiki/utilities.Interface.UtilitiesType)
-
-#### Defined in
-
-[registry/types/Middlewares/BaseMiddlewareType.ts:15](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/registry/types/Middlewares/BaseMiddlewareType.ts#L15)
+[registry/types/Middlewares/BaseMiddlewareType.ts:34](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/registry/types/Middlewares/BaseMiddlewareType.ts#L34)
 
 ## Methods
-
-### registerApplicationMiddleware()
-
-> **registerApplicationMiddleware**(`_registry`): [`ApplicationMiddleware`](../wiki/types.Class.ApplicationMiddleware)
-
-#### Parameters
-
-• **\_registry**: [`ApplicationRegistry`](../wiki/types.Class.ApplicationRegistry)
-
-#### Returns
-
-[`ApplicationMiddleware`](../wiki/types.Class.ApplicationMiddleware)
-
-#### Defined in
-
-[registry/types/Middlewares/BaseMiddlewareType.ts:31](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/registry/types/Middlewares/BaseMiddlewareType.ts#L31)
-
-***
 
 ### run()
 
 > **run**(`_request`, `_response`, `next`): `void` \| `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\> \| [`Promise`](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Promise)\<`void` \| `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>\>
+
+The run function for this middleware, this function cannot be redefined to use another name, but only the content within the function.
+
+Placeholder run function if nothing is defined:
 
 #### Parameters
 
@@ -90,6 +52,30 @@
 
 `void` \| `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\> \| [`Promise`](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Promise)\<`void` \| `Response`\<`any`, [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)\<`string`, `any`\>\>\>
 
+#### Example
+
+```ts
+return next();
+
+@public
+```
+
 #### Defined in
 
-[registry/types/Middlewares/BaseMiddlewareType.ts:23](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/registry/types/Middlewares/BaseMiddlewareType.ts#L23)
+[registry/types/Middlewares/BaseMiddlewareType.ts:61](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/registry/types/Middlewares/BaseMiddlewareType.ts#L61)
+
+***
+
+### setApplicationMiddlewareOptions()
+
+> **setApplicationMiddlewareOptions**(): [`MiddlewareOptions`](../wiki/types.registry.MiddlewareOptions.Interface.MiddlewareOptions)
+
+Set the details for this middleware.
+
+#### Returns
+
+[`MiddlewareOptions`](../wiki/types.registry.MiddlewareOptions.Interface.MiddlewareOptions)
+
+#### Defined in
+
+[registry/types/Middlewares/BaseMiddlewareType.ts:74](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/registry/types/Middlewares/BaseMiddlewareType.ts#L74)

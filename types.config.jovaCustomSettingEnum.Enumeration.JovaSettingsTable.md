@@ -1,4 +1,4 @@
-[Jova.js by Bracketed Softworks v1.0.2](../wiki/modules) / [types/config/jovaCustomSettingEnum](../wiki/types.config.jovaCustomSettingEnum) / JovaSettingsTable
+[Jova.js by Bracketed Softworks v1.5.0](../wiki/modules) / [types/config/jovaCustomSettingEnum](../wiki/types.config.jovaCustomSettingEnum) / JovaSettingsTable
 
 # Enumeration: JovaSettingsTable
 
@@ -26,7 +26,7 @@ undefined
 
 #### Defined in
 
-[types/config/jovaCustomSettingEnum.ts:18](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/types/config/jovaCustomSettingEnum.ts#L18)
+[types/config/jovaCustomSettingEnum.ts:18](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/types/config/jovaCustomSettingEnum.ts#L18)
 
 ***
 
@@ -46,7 +46,7 @@ process.env.NODE_ENV | "development"
 
 #### Defined in
 
-[types/config/jovaCustomSettingEnum.ts:27](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/types/config/jovaCustomSettingEnum.ts#L27)
+[types/config/jovaCustomSettingEnum.ts:27](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/types/config/jovaCustomSettingEnum.ts#L27)
 
 ***
 
@@ -66,7 +66,7 @@ https://expressjs.com/en/api.html#app.settings.table
 
 #### Defined in
 
-[types/config/jovaCustomSettingEnum.ts:36](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/types/config/jovaCustomSettingEnum.ts#L36)
+[types/config/jovaCustomSettingEnum.ts:36](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/types/config/jovaCustomSettingEnum.ts#L36)
 
 ***
 
@@ -87,7 +87,7 @@ undefined
 
 #### Defined in
 
-[types/config/jovaCustomSettingEnum.ts:55](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/types/config/jovaCustomSettingEnum.ts#L55)
+[types/config/jovaCustomSettingEnum.ts:55](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/types/config/jovaCustomSettingEnum.ts#L55)
 
 ***
 
@@ -107,7 +107,7 @@ https://expressjs.com/en/api.html#app.settings.table
 
 #### Defined in
 
-[types/config/jovaCustomSettingEnum.ts:45](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/types/config/jovaCustomSettingEnum.ts#L45)
+[types/config/jovaCustomSettingEnum.ts:45](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/types/config/jovaCustomSettingEnum.ts#L45)
 
 ***
 
@@ -129,7 +129,7 @@ undefined
 
 #### Defined in
 
-[types/config/jovaCustomSettingEnum.ts:66](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/types/config/jovaCustomSettingEnum.ts#L66)
+[types/config/jovaCustomSettingEnum.ts:66](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/types/config/jovaCustomSettingEnum.ts#L66)
 
 ***
 
@@ -151,7 +151,7 @@ undefined
 
 #### Defined in
 
-[types/config/jovaCustomSettingEnum.ts:77](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/types/config/jovaCustomSettingEnum.ts#L77)
+[types/config/jovaCustomSettingEnum.ts:77](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/types/config/jovaCustomSettingEnum.ts#L77)
 
 ***
 
@@ -171,7 +171,7 @@ true
 
 #### Defined in
 
-[types/config/jovaCustomSettingEnum.ts:167](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/types/config/jovaCustomSettingEnum.ts#L167)
+[types/config/jovaCustomSettingEnum.ts:167](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/types/config/jovaCustomSettingEnum.ts#L167)
 
 ***
 
@@ -197,7 +197,7 @@ https://expressjs.com/en/api.html#app.settings.table
 
 #### Defined in
 
-[types/config/jovaCustomSettingEnum.ts:92](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/types/config/jovaCustomSettingEnum.ts#L92)
+[types/config/jovaCustomSettingEnum.ts:92](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/types/config/jovaCustomSettingEnum.ts#L92)
 
 ***
 
@@ -219,7 +219,7 @@ undefined
 
 #### Defined in
 
-[types/config/jovaCustomSettingEnum.ts:103](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/types/config/jovaCustomSettingEnum.ts#L103)
+[types/config/jovaCustomSettingEnum.ts:103](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/types/config/jovaCustomSettingEnum.ts#L103)
 
 ***
 
@@ -239,7 +239,7 @@ https://expressjs.com/en/api.html#app.settings.table
 
 #### Defined in
 
-[types/config/jovaCustomSettingEnum.ts:112](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/types/config/jovaCustomSettingEnum.ts#L112)
+[types/config/jovaCustomSettingEnum.ts:112](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/types/config/jovaCustomSettingEnum.ts#L112)
 
 ***
 
@@ -265,7 +265,7 @@ false
 
 #### Defined in
 
-[types/config/jovaCustomSettingEnum.ts:127](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/types/config/jovaCustomSettingEnum.ts#L127)
+[types/config/jovaCustomSettingEnum.ts:127](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/types/config/jovaCustomSettingEnum.ts#L127)
 
 ***
 
@@ -287,7 +287,7 @@ true | undefined
 
 #### Defined in
 
-[types/config/jovaCustomSettingEnum.ts:147](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/types/config/jovaCustomSettingEnum.ts#L147)
+[types/config/jovaCustomSettingEnum.ts:147](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/types/config/jovaCustomSettingEnum.ts#L147)
 
 ***
 
@@ -309,7 +309,7 @@ undefined
 
 #### Defined in
 
-[types/config/jovaCustomSettingEnum.ts:158](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/types/config/jovaCustomSettingEnum.ts#L158)
+[types/config/jovaCustomSettingEnum.ts:158](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/types/config/jovaCustomSettingEnum.ts#L158)
 
 ***
 
@@ -329,4 +329,4 @@ process.cwd() + '/views'
 
 #### Defined in
 
-[types/config/jovaCustomSettingEnum.ts:136](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/types/config/jovaCustomSettingEnum.ts#L136)
+[types/config/jovaCustomSettingEnum.ts:136](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/types/config/jovaCustomSettingEnum.ts#L136)

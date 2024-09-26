@@ -1,4 +1,4 @@
-[Jova.js by Bracketed Softworks v1.0.2](../wiki/modules) / types/config/jovaCustomSettingEnum
+[Jova.js by Bracketed Softworks v1.5.0](../wiki/modules) / types/config/jovaCustomSettingEnum
 
 # types/config/jovaCustomSettingEnum
 

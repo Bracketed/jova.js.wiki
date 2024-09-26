@@ -1,4 +1,4 @@
-[Jova.js by Bracketed Softworks v1.0.2](../wiki/modules) / [types](../wiki/types) / ApplicationListener
+[Jova.js by Bracketed Softworks v1.5.0](../wiki/modules) / [types](../wiki/types) / ApplicationListener
 
 # Class: ApplicationListener
 
@@ -30,7 +30,7 @@ Gets the Event Listener's Details.
 
 ##### event
 
-> **event**: [`ApplicationEvent`](../wiki/types.JovaEvents.Enumeration.ApplicationEvent)
+> **event**: [`ApplicationEvent`](../wiki/types.jova.Events.Enumeration.ApplicationEvent)
 
 ##### handler
 
@@ -38,7 +38,7 @@ Gets the Event Listener's Details.
 
 #### Defined in
 
-[registry/types/Events/AppEventType.ts:43](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/registry/types/Events/AppEventType.ts#L43)
+[registry/types/Events/AppEventType.ts:43](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/registry/types/Events/AppEventType.ts#L43)
 
 ***
 
@@ -50,7 +50,7 @@ Set the event type for the event listener.
 
 #### Parameters
 
-• **type**: [`ApplicationEvent`](../wiki/types.JovaEvents.Enumeration.ApplicationEvent)
+• **type**: [`ApplicationEvent`](../wiki/types.jova.Events.Enumeration.ApplicationEvent)
 
 #### Returns
 
@@ -70,7 +70,7 @@ ApplicationEvent.ALL
 
 #### Defined in
 
-[registry/types/Events/AppEventType.ts:21](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/registry/types/Events/AppEventType.ts#L21)
+[registry/types/Events/AppEventType.ts:21](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/registry/types/Events/AppEventType.ts#L21)
 
 ***
 
@@ -96,4 +96,4 @@ this.setHandler(this.run)
 
 #### Defined in
 
-[registry/types/Events/AppEventType.ts:33](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/registry/types/Events/AppEventType.ts#L33)
+[registry/types/Events/AppEventType.ts:33](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/registry/types/Events/AppEventType.ts#L33)

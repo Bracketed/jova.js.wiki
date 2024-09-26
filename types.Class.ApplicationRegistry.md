@@ -1,4 +1,4 @@
-[Jova.js by Bracketed Softworks v1.0.2](../wiki/modules) / [types](../wiki/types) / ApplicationRegistry
+[Jova.js by Bracketed Softworks v1.5.0](../wiki/modules) / [types](../wiki/types) / ApplicationRegistry
 
 # Class: ApplicationRegistry
 
@@ -24,7 +24,7 @@ Creates Registry a instance.
 
 #### Defined in
 
-[registry/Registry.ts:33](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/registry/Registry.ts#L33)
+[registry/Registry.ts:32](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/registry/Registry.ts#L32)
 
 ## Methods
 
@@ -40,7 +40,7 @@ Clear all registries.
 
 #### Defined in
 
-[registry/Registry.ts:166](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/registry/Registry.ts#L166)
+[registry/Registry.ts:163](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/registry/Registry.ts#L163)
 
 ***
 
@@ -56,7 +56,7 @@ Gets all the routes currently attached to the registry.
 
 #### Defined in
 
-[registry/Registry.ts:126](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/registry/Registry.ts#L126)
+[registry/Registry.ts:123](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/registry/Registry.ts#L123)
 
 ***
 
@@ -72,7 +72,7 @@ Gets all the middlewares currently attached to the registry.
 
 #### Defined in
 
-[registry/Registry.ts:145](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/registry/Registry.ts#L145)
+[registry/Registry.ts:142](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/registry/Registry.ts#L142)
 
 ***
 
@@ -88,7 +88,7 @@ Gets all the routes currently attached to the registry.
 
 #### Defined in
 
-[registry/Registry.ts:102](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/registry/Registry.ts#L102)
+[registry/Registry.ts:101](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/registry/Registry.ts#L101)
 
 ***
 
@@ -118,7 +118,7 @@ return registry.registerApplicationEvent((event) =>
 
 #### Defined in
 
-[registry/Registry.ts:68](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/registry/Registry.ts#L68)
+[registry/Registry.ts:67](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/registry/Registry.ts#L67)
 
 ***
 
@@ -149,7 +149,7 @@ return registry.registerApplicationMiddleware((middleware) =>
 
 #### Defined in
 
-[registry/Registry.ts:89](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/registry/Registry.ts#L89)
+[registry/Registry.ts:88](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/registry/Registry.ts#L88)
 
 ***
 
@@ -180,4 +180,4 @@ return registry.registerApplicationRoutes((route) =>
 
 #### Defined in
 
-[registry/Registry.ts:50](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/registry/Registry.ts#L50)
+[registry/Registry.ts:49](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/registry/Registry.ts#L49)

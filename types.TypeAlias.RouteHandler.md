@@ -1,4 +1,4 @@
-[Jova.js by Bracketed Softworks v1.0.2](../wiki/modules) / [types](../wiki/types) / RouteHandler
+[Jova.js by Bracketed Softworks v1.5.0](../wiki/modules) / [types](../wiki/types) / RouteHandler
 
 # Type Alias: RouteHandler()
 
@@ -16,4 +16,4 @@
 
 ## Defined in
 
-[registry/types/Routes/RouteHandlerType.ts:3](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/registry/types/Routes/RouteHandlerType.ts#L3)
+[registry/types/Routes/RouteHandlerType.ts:3](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/registry/types/Routes/RouteHandlerType.ts#L3)

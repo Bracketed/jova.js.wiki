@@ -1,4 +1,4 @@
-[Jova.js by Bracketed Softworks v1.0.2](../wiki/modules) / [index](../wiki/index) / JovaServer
+[Jova.js by Bracketed Softworks v1.5.0](../wiki/modules) / [index](../wiki/index) / JovaServer
 
 # Class: JovaServer
 
@@ -38,7 +38,7 @@ undefined
 
 #### Defined in
 
-[index.ts:139](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/index.ts#L139)
+[index.ts:139](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/index.ts#L139)
 
 ## Properties
 
@@ -60,7 +60,7 @@ any
 
 #### Defined in
 
-[index.ts:243](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/index.ts#L243)
+[index.ts:243](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/index.ts#L243)
 
 ***
 
@@ -84,7 +84,7 @@ any
 
 #### Defined in
 
-[index.ts:232](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/index.ts#L232)
+[index.ts:232](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/index.ts#L232)
 
 ***
 
@@ -99,13 +99,13 @@ Once set, the value of `container` properties persist throughout the life of the
 in contrast with response.locals properties that are valid only for the lifetime of the request.
 You can access local variables in templates rendered within the application.
 This is useful for providing helper functions to templates, as well as application-level data.
-Local variables are available in middleware via `request.app.locals`.
+Local variables are available in middleware via `request.app.locals` or `this.container`.
 
 Source: http://expressjs.com/en/5x/api.html#app.locals
 
 #### Defined in
 
-[index.ts:430](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/index.ts#L430)
+[index.ts:430](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/index.ts#L430)
 
 ***
 
@@ -127,7 +127,7 @@ any
 
 #### Defined in
 
-[index.ts:277](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/index.ts#L277)
+[index.ts:277](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/index.ts#L277)
 
 ***
 
@@ -190,7 +190,7 @@ string
 
 #### Defined in
 
-[index.ts:414](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/index.ts#L414)
+[index.ts:414](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/index.ts#L414)
 
 ***
 
@@ -226,7 +226,7 @@ setting) setting string | JovaSettingsTable
 
 #### Defined in
 
-[index.ts:266](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/index.ts#L266)
+[index.ts:266](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/index.ts#L266)
 
 ***
 
@@ -250,7 +250,7 @@ any
 
 #### Defined in
 
-[index.ts:343](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/index.ts#L343)
+[index.ts:343](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/index.ts#L343)
 
 ***
 
@@ -271,7 +271,7 @@ Source: http://expressjs.com/en/5x/api.html#app.locals
 
 #### Defined in
 
-[index.ts:446](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/index.ts#L446)
+[index.ts:446](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/index.ts#L446)
 
 ***
 
@@ -294,7 +294,7 @@ any
 
 #### Defined in
 
-[index.ts:383](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/index.ts#L383)
+[index.ts:383](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/index.ts#L383)
 
 ***
 
@@ -318,7 +318,7 @@ any
 
 #### Defined in
 
-[index.ts:357](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/index.ts#L357)
+[index.ts:357](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/index.ts#L357)
 
 ***
 
@@ -385,7 +385,7 @@ since version 4.11
 
 #### Defined in
 
-[index.ts:286](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/index.ts#L286)
+[index.ts:286](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/index.ts#L286)
 
 ***
 
@@ -415,7 +415,7 @@ return value would be "/blog/admin".
 
 #### Defined in
 
-[index.ts:459](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/index.ts#L459)
+[index.ts:459](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/index.ts#L459)
 
 ***
 
@@ -439,7 +439,7 @@ The port number defined by the Server Options or in the `listen` function.
 
 #### Defined in
 
-[index.ts:111](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/index.ts#L111)
+[index.ts:111](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/index.ts#L111)
 
 ***
 
@@ -461,7 +461,7 @@ any
 
 #### Defined in
 
-[index.ts:297](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/index.ts#L297)
+[index.ts:297](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/index.ts#L297)
 
 ***
 
@@ -483,7 +483,7 @@ any
 
 #### Defined in
 
-[index.ts:308](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/index.ts#L308)
+[index.ts:308](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/index.ts#L308)
 
 ***
 
@@ -495,7 +495,7 @@ The application registry, contains all the routes, middlewares and event handler
 
 #### Defined in
 
-[index.ts:128](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/index.ts#L128)
+[index.ts:128](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/index.ts#L128)
 
 ***
 
@@ -545,7 +545,7 @@ app.render('email', { name: 'Tobi' }, function(err, html){
 
 #### Defined in
 
-[index.ts:319](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/index.ts#L319)
+[index.ts:319](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/index.ts#L319)
 
 ***
 
@@ -580,7 +580,7 @@ Source: http://expressjs.com/en/5x/api.html#app.route
 
 #### Defined in
 
-[index.ts:329](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/index.ts#L329)
+[index.ts:329](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/index.ts#L329)
 
 ***
 
@@ -603,7 +603,7 @@ any
 
 #### Defined in
 
-[index.ts:370](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/index.ts#L370)
+[index.ts:370](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/index.ts#L370)
 
 ## Methods
 
@@ -625,7 +625,7 @@ Check for a free port to host your Jova server, optionally fund an available one
 
 #### Defined in
 
-[index.ts:191](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/index.ts#L191)
+[index.ts:191](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/index.ts#L191)
 
 ***
 
@@ -667,7 +667,7 @@ await server.listen(3000, true); // With port increment
 
 #### Defined in
 
-[index.ts:600](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/index.ts#L600)
+[index.ts:634](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/index.ts#L634)
 
 ***
 
@@ -700,7 +700,7 @@ any
 
 #### Defined in
 
-[index.ts:400](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/index.ts#L400)
+[index.ts:400](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/index.ts#L400)
 
 ***
 
@@ -722,4 +722,4 @@ Run a Jova test server, starts up and shuts back down returning an optional 0 ex
 
 #### Defined in
 
-[index.ts:665](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/index.ts#L665)
+[index.ts:692](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/index.ts#L692)

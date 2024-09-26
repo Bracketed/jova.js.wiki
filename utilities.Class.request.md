@@ -1,4 +1,4 @@
-[Jova.js by Bracketed Softworks v1.0.2](../wiki/modules) / [utilities](../wiki/utilities) / request
+[Jova.js by Bracketed Softworks v1.5.0](../wiki/modules) / [utilities](../wiki/utilities) / request
 
 # Class: request
 
@@ -73,7 +73,7 @@ The Content Type
 
 #### Defined in
 
-[utilities/exports/RequestUtil.ts:315](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/utilities/exports/RequestUtil.ts#L315)
+[utilities/exports/RequestUtil.ts:315](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/utilities/exports/RequestUtil.ts#L315)
 
 ***
 
@@ -103,7 +103,7 @@ The Content Charset
 
 #### Defined in
 
-[utilities/exports/RequestUtil.ts:421](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/utilities/exports/RequestUtil.ts#L421)
+[utilities/exports/RequestUtil.ts:421](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/utilities/exports/RequestUtil.ts#L421)
 
 ***
 
@@ -131,7 +131,7 @@ The `ApplicationRequest` object from your route handler.
 
 #### Defined in
 
-[utilities/exports/RequestUtil.ts:436](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/utilities/exports/RequestUtil.ts#L436)
+[utilities/exports/RequestUtil.ts:436](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/utilities/exports/RequestUtil.ts#L436)
 
 ***
 
@@ -161,7 +161,7 @@ The Content Encoder
 
 #### Defined in
 
-[utilities/exports/RequestUtil.ts:454](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/utilities/exports/RequestUtil.ts#L454)
+[utilities/exports/RequestUtil.ts:454](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/utilities/exports/RequestUtil.ts#L454)
 
 ***
 
@@ -189,7 +189,7 @@ The `ApplicationRequest` object from your route handler.
 
 #### Defined in
 
-[utilities/exports/RequestUtil.ts:469](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/utilities/exports/RequestUtil.ts#L469)
+[utilities/exports/RequestUtil.ts:469](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/utilities/exports/RequestUtil.ts#L469)
 
 ***
 
@@ -219,7 +219,7 @@ The Content Language
 
 #### Defined in
 
-[utilities/exports/RequestUtil.ts:487](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/utilities/exports/RequestUtil.ts#L487)
+[utilities/exports/RequestUtil.ts:487](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/utilities/exports/RequestUtil.ts#L487)
 
 ***
 
@@ -247,7 +247,7 @@ The `ApplicationRequest` object from your route handler.
 
 #### Defined in
 
-[utilities/exports/RequestUtil.ts:502](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/utilities/exports/RequestUtil.ts#L502)
+[utilities/exports/RequestUtil.ts:502](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/utilities/exports/RequestUtil.ts#L502)
 
 ***
 
@@ -308,7 +308,7 @@ The Content Type
 
 #### Defined in
 
-[utilities/exports/RequestUtil.ts:360](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/utilities/exports/RequestUtil.ts#L360)
+[utilities/exports/RequestUtil.ts:360](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/utilities/exports/RequestUtil.ts#L360)
 
 ***
 
@@ -367,7 +367,7 @@ The `ApplicationRequest` object from your route handler.
 
 #### Defined in
 
-[utilities/exports/RequestUtil.ts:405](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/utilities/exports/RequestUtil.ts#L405)
+[utilities/exports/RequestUtil.ts:405](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/utilities/exports/RequestUtil.ts#L405)
 
 ***
 
@@ -393,7 +393,7 @@ The HTTP request header field.
 
 #### Defined in
 
-[utilities/exports/RequestUtil.ts:41](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/utilities/exports/RequestUtil.ts#L41)
+[utilities/exports/RequestUtil.ts:41](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/utilities/exports/RequestUtil.ts#L41)
 
 ***
 
@@ -419,7 +419,7 @@ The HTTP request header field.
 
 #### Defined in
 
-[utilities/exports/RequestUtil.ts:19](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/utilities/exports/RequestUtil.ts#L19)
+[utilities/exports/RequestUtil.ts:19](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/utilities/exports/RequestUtil.ts#L19)
 
 ***
 
@@ -445,7 +445,7 @@ The HTTP request header field.
 
 #### Defined in
 
-[utilities/exports/RequestUtil.ts:30](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/utilities/exports/RequestUtil.ts#L30)
+[utilities/exports/RequestUtil.ts:30](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/utilities/exports/RequestUtil.ts#L30)
 
 ***
 
@@ -490,7 +490,7 @@ The Content Type.
 
 #### Defined in
 
-[utilities/exports/RequestUtil.ts:71](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/utilities/exports/RequestUtil.ts#L71)
+[utilities/exports/RequestUtil.ts:71](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/utilities/exports/RequestUtil.ts#L71)
 
 ***
 
@@ -535,7 +535,7 @@ The Content Type.
 
 #### Defined in
 
-[utilities/exports/RequestUtil.ts:137](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/utilities/exports/RequestUtil.ts#L137)
+[utilities/exports/RequestUtil.ts:137](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/utilities/exports/RequestUtil.ts#L137)
 
 ***
 
@@ -580,7 +580,7 @@ The Content Type.
 
 #### Defined in
 
-[utilities/exports/RequestUtil.ts:104](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/utilities/exports/RequestUtil.ts#L104)
+[utilities/exports/RequestUtil.ts:104](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/utilities/exports/RequestUtil.ts#L104)
 
 ***
 
@@ -625,7 +625,7 @@ An object that can have the following properties:
 
 #### Defined in
 
-[utilities/exports/RequestUtil.ts:267](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/utilities/exports/RequestUtil.ts#L267)
+[utilities/exports/RequestUtil.ts:267](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/utilities/exports/RequestUtil.ts#L267)
 
 ***
 
@@ -670,7 +670,7 @@ The Content Type.
 
 #### Defined in
 
-[utilities/exports/RequestUtil.ts:170](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/utilities/exports/RequestUtil.ts#L170)
+[utilities/exports/RequestUtil.ts:170](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/utilities/exports/RequestUtil.ts#L170)
 
 ***
 
@@ -715,7 +715,7 @@ The Content Type.
 
 #### Defined in
 
-[utilities/exports/RequestUtil.ts:236](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/utilities/exports/RequestUtil.ts#L236)
+[utilities/exports/RequestUtil.ts:236](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/utilities/exports/RequestUtil.ts#L236)
 
 ***
 
@@ -760,4 +760,4 @@ The Content Type.
 
 #### Defined in
 
-[utilities/exports/RequestUtil.ts:203](https://github.com/Bracketed/jova.js/blob/fd479a9b96e793e18f10239f20ab3b7945582fb7/src/utilities/exports/RequestUtil.ts#L203)
+[utilities/exports/RequestUtil.ts:203](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/utilities/exports/RequestUtil.ts#L203)
