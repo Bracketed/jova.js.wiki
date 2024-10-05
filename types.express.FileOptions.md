@@ -1,4 +1,4 @@
-[Jova.js by Bracketed Softworks v1.5.0](../wiki/modules) / types/express/FileOptions
+[Jova.js by Bracketed Softworks v1.5.5](../wiki/modules) / types/express/FileOptions
 
 # types/express/FileOptions
 

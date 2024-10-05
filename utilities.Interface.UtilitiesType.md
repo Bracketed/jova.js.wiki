@@ -1,4 +1,4 @@
-[Jova.js by Bracketed Softworks v1.5.0](../wiki/modules) / [utilities](../wiki/utilities) / UtilitiesType
+[Jova.js by Bracketed Softworks v1.5.5](../wiki/modules) / [utilities](../wiki/utilities) / UtilitiesType
 
 # Interface: UtilitiesType
 
@@ -10,7 +10,7 @@
 
 #### Defined in
 
-[utilities/index.ts:6](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/utilities/index.ts#L6)
+[utilities/index.ts:6](https://github.com/Bracketed/jova.js/blob/e717b3441abcb73a8b9967866c142ddf54382394/src/utilities/index.ts#L6)
 
 ***
 
@@ -20,4 +20,4 @@
 
 #### Defined in
 
-[utilities/index.ts:5](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/utilities/index.ts#L5)
+[utilities/index.ts:5](https://github.com/Bracketed/jova.js/blob/e717b3441abcb73a8b9967866c142ddf54382394/src/utilities/index.ts#L5)

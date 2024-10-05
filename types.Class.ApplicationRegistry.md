@@ -1,4 +1,4 @@
-[Jova.js by Bracketed Softworks v1.5.0](../wiki/modules) / [types](../wiki/types) / ApplicationRegistry
+[Jova.js by Bracketed Softworks v1.5.5](../wiki/modules) / [types](../wiki/types) / ApplicationRegistry
 
 # Class: ApplicationRegistry
 
@@ -16,7 +16,9 @@ Creates Registry a instance.
 
 #### Parameters
 
-• **options**: `RegistryOptions`
+• **options**
+
+• **options.basePath?**: `string`
 
 #### Returns
 
@@ -24,7 +26,7 @@ Creates Registry a instance.
 
 #### Defined in
 
-[registry/Registry.ts:32](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/registry/Registry.ts#L32)
+[Registry.ts:27](https://github.com/Bracketed/jova.js/blob/e717b3441abcb73a8b9967866c142ddf54382394/src/Registry.ts#L27)
 
 ## Methods
 
@@ -40,7 +42,7 @@ Clear all registries.
 
 #### Defined in
 
-[registry/Registry.ts:163](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/registry/Registry.ts#L163)
+[Registry.ts:158](https://github.com/Bracketed/jova.js/blob/e717b3441abcb73a8b9967866c142ddf54382394/src/Registry.ts#L158)
 
 ***
 
@@ -56,7 +58,7 @@ Gets all the routes currently attached to the registry.
 
 #### Defined in
 
-[registry/Registry.ts:123](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/registry/Registry.ts#L123)
+[Registry.ts:118](https://github.com/Bracketed/jova.js/blob/e717b3441abcb73a8b9967866c142ddf54382394/src/Registry.ts#L118)
 
 ***
 
@@ -72,7 +74,7 @@ Gets all the middlewares currently attached to the registry.
 
 #### Defined in
 
-[registry/Registry.ts:142](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/registry/Registry.ts#L142)
+[Registry.ts:137](https://github.com/Bracketed/jova.js/blob/e717b3441abcb73a8b9967866c142ddf54382394/src/Registry.ts#L137)
 
 ***
 
@@ -88,13 +90,13 @@ Gets all the routes currently attached to the registry.
 
 #### Defined in
 
-[registry/Registry.ts:101](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/registry/Registry.ts#L101)
+[Registry.ts:96](https://github.com/Bracketed/jova.js/blob/e717b3441abcb73a8b9967866c142ddf54382394/src/Registry.ts#L96)
 
 ***
 
 ### registerApplicationEvent()
 
-> **registerApplicationEvent**(`configureEvent`): [`ApplicationListener`](../wiki/types.Class.ApplicationListener)
+> **registerApplicationEvent**(`configureEvent`): [`ApplicationListener`](../wiki/types.registry.Events.AppEventType.Class.ApplicationListener)
 
 Register an app event to the registry, does not work if the Jova App has already been initialised, but will work if the app has not.
 
@@ -104,7 +106,7 @@ Register an app event to the registry, does not work if the Jova App has already
 
 #### Returns
 
-[`ApplicationListener`](../wiki/types.Class.ApplicationListener)
+[`ApplicationListener`](../wiki/types.registry.Events.AppEventType.Class.ApplicationListener)
 
 #### Example
 
@@ -118,13 +120,13 @@ return registry.registerApplicationEvent((event) =>
 
 #### Defined in
 
-[registry/Registry.ts:67](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/registry/Registry.ts#L67)
+[Registry.ts:62](https://github.com/Bracketed/jova.js/blob/e717b3441abcb73a8b9967866c142ddf54382394/src/Registry.ts#L62)
 
 ***
 
 ### registerApplicationMiddleware()
 
-> **registerApplicationMiddleware**(`configureMiddleware`): [`ApplicationMiddleware`](../wiki/types.Class.ApplicationMiddleware)
+> **registerApplicationMiddleware**(`configureMiddleware`): [`ApplicationMiddleware`](../wiki/types.registry.Middlewares.AppMiddlewareType.Class.ApplicationMiddleware)
 
 Register an app middleware to the registry, does not work if the Jova App has already been initialised, but will work if the app has not.
 
@@ -134,7 +136,7 @@ Register an app middleware to the registry, does not work if the Jova App has al
 
 #### Returns
 
-[`ApplicationMiddleware`](../wiki/types.Class.ApplicationMiddleware)
+[`ApplicationMiddleware`](../wiki/types.registry.Middlewares.AppMiddlewareType.Class.ApplicationMiddleware)
 
 #### Example
 
@@ -149,13 +151,13 @@ return registry.registerApplicationMiddleware((middleware) =>
 
 #### Defined in
 
-[registry/Registry.ts:88](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/registry/Registry.ts#L88)
+[Registry.ts:83](https://github.com/Bracketed/jova.js/blob/e717b3441abcb73a8b9967866c142ddf54382394/src/Registry.ts#L83)
 
 ***
 
 ### registerApplicationRoutes()
 
-> **registerApplicationRoutes**(`configureRoute`): [`ApplicationRoute`](../wiki/types.Class.ApplicationRoute)
+> **registerApplicationRoutes**(`configureRoute`): [`ApplicationRoute`](../wiki/types.registry.Routes.AppRouteType.Class.ApplicationRoute)
 
 Register an app route to the registry, does not work if the Jova App has already been initialised, but will work if the app has not.
 
@@ -165,7 +167,7 @@ Register an app route to the registry, does not work if the Jova App has already
 
 #### Returns
 
-[`ApplicationRoute`](../wiki/types.Class.ApplicationRoute)
+[`ApplicationRoute`](../wiki/types.registry.Routes.AppRouteType.Class.ApplicationRoute)
 
 #### Example
 
@@ -180,4 +182,4 @@ return registry.registerApplicationRoutes((route) =>
 
 #### Defined in
 
-[registry/Registry.ts:49](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/registry/Registry.ts#L49)
+[Registry.ts:44](https://github.com/Bracketed/jova.js/blob/e717b3441abcb73a8b9967866c142ddf54382394/src/Registry.ts#L44)

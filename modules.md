@@ -1,4 +1,4 @@
-# Jova.js by Bracketed Softworks v1.5.0
+# Jova.js by Bracketed Softworks v1.5.5
 
 ## Modules
 
@@ -12,6 +12,11 @@
 - [types/config/jovaSettingsObject](../wiki/types.config.jovaSettingsObject)
 - [types/config/rateLimitDatabaseOptionsObject](../wiki/types.config.rateLimitDatabaseOptionsObject)
 - [types/config/rateLimitOptionsObject](../wiki/types.config.rateLimitOptionsObject)
+- [types/cors/CustomOrigin](../wiki/types.cors.CustomOrigin)
+- [types/cors/Options](../wiki/types.cors.Options)
+- [types/cors/OptionsDelegate](../wiki/types.cors.OptionsDelegate)
+- [types/cors/Request](../wiki/types.cors.Request)
+- [types/cors/StaticOrigin](../wiki/types.cors.StaticOrigin)
 - [types/express/DownloadOptions](../wiki/types.express.DownloadOptions)
 - [types/express/FileOptions](../wiki/types.express.FileOptions)
 - [types/express/SendOptions](../wiki/types.express.SendOptions)
@@ -22,6 +27,15 @@
 - [types/http/RequestMethods](../wiki/types.http.RequestMethods)
 - [types/http/ResponseCodes](../wiki/types.http.ResponseCodes)
 - [types/jova/Events](../wiki/types.jova.Events)
-- [types/registry/EventListenerOptions](../wiki/types.registry.EventListenerOptions)
-- [types/registry/MiddlewareOptions](../wiki/types.registry.MiddlewareOptions)
+- [types/registry/Events/AppEventType](../wiki/types.registry.Events.AppEventType)
+- [types/registry/Events/BaseEventType](../wiki/types.registry.Events.BaseEventType)
+- [types/registry/Events/EventHandlerType](../wiki/types.registry.Events.EventHandlerType)
+- [types/registry/Events/EventListenerOptions](../wiki/types.registry.Events.EventListenerOptions)
+- [types/registry/Middlewares/AppMiddlewareType](../wiki/types.registry.Middlewares.AppMiddlewareType)
+- [types/registry/Middlewares/BaseMiddlewareType](../wiki/types.registry.Middlewares.BaseMiddlewareType)
+- [types/registry/Middlewares/MiddlewareHandlerType](../wiki/types.registry.Middlewares.MiddlewareHandlerType)
+- [types/registry/Middlewares/MiddlewareOptions](../wiki/types.registry.Middlewares.MiddlewareOptions)
+- [types/registry/Routes/AppRouteType](../wiki/types.registry.Routes.AppRouteType)
+- [types/registry/Routes/BaseRouteType](../wiki/types.registry.Routes.BaseRouteType)
+- [types/registry/Routes/RouteHandlerType](../wiki/types.registry.Routes.RouteHandlerType)
 - [utilities](../wiki/utilities)

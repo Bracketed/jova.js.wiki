@@ -1,4 +1,4 @@
-[Jova.js by Bracketed Softworks v1.5.0](../wiki/modules) / [types/jova/Events](../wiki/types.jova.Events) / ApplicationEvent
+[Jova.js by Bracketed Softworks v1.5.5](../wiki/modules) / [types/jova/Events](../wiki/types.jova.Events) / ApplicationEvent
 
 # Enumeration: ApplicationEvent
 
@@ -20,7 +20,7 @@ Listener Handler Params: `event: ApplicationEvent, ...args: any[]`
 
 #### Defined in
 
-[types/jova/Events.ts:31](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/types/jova/Events.ts#L31)
+[types/jova/Events.ts:31](https://github.com/Bracketed/jova.js/blob/e717b3441abcb73a8b9967866c142ddf54382394/src/types/jova/Events.ts#L31)
 
 ***
 
@@ -36,7 +36,7 @@ Listener Handler Params: `error: Error | unknown`
 
 #### Defined in
 
-[types/jova/Events.ts:39](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/types/jova/Events.ts#L39)
+[types/jova/Events.ts:39](https://github.com/Bracketed/jova.js/blob/e717b3441abcb73a8b9967866c142ddf54382394/src/types/jova/Events.ts#L39)
 
 ***
 
@@ -52,7 +52,7 @@ Listener Handler Params: `application: JovaServer`
 
 #### Defined in
 
-[types/jova/Events.ts:47](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/types/jova/Events.ts#L47)
+[types/jova/Events.ts:47](https://github.com/Bracketed/jova.js/blob/e717b3441abcb73a8b9967866c142ddf54382394/src/types/jova/Events.ts#L47)
 
 ***
 
@@ -68,7 +68,7 @@ Listener Handler Params: `none`
 
 #### Defined in
 
-[types/jova/Events.ts:15](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/types/jova/Events.ts#L15)
+[types/jova/Events.ts:15](https://github.com/Bracketed/jova.js/blob/e717b3441abcb73a8b9967866c142ddf54382394/src/types/jova/Events.ts#L15)
 
 ***
 
@@ -84,4 +84,4 @@ Listener Handler Params: `request: ApplicationRequest`
 
 #### Defined in
 
-[types/jova/Events.ts:23](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/types/jova/Events.ts#L23)
+[types/jova/Events.ts:23](https://github.com/Bracketed/jova.js/blob/e717b3441abcb73a8b9967866c142ddf54382394/src/types/jova/Events.ts#L23)

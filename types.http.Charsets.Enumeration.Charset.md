@@ -1,4 +1,4 @@
-[Jova.js by Bracketed Softworks v1.5.0](../wiki/modules) / [types/http/Charsets](../wiki/types.http.Charsets) / Charset
+[Jova.js by Bracketed Softworks v1.5.5](../wiki/modules) / [types/http/Charsets](../wiki/types.http.Charsets) / Charset
 
 # Enumeration: Charset
 
@@ -18,7 +18,7 @@ https://en.wikipedia.org/wiki/ISO/IEC_8859-1
 
 #### Defined in
 
-[types/http/Charsets.ts:15](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/types/http/Charsets.ts#L15)
+[types/http/Charsets.ts:15](https://github.com/Bracketed/jova.js/blob/e717b3441abcb73a8b9967866c142ddf54382394/src/types/http/Charsets.ts#L15)
 
 ***
 
@@ -34,7 +34,7 @@ https://en.wikipedia.org/wiki/ISO/IEC_8859-2
 
 #### Defined in
 
-[types/http/Charsets.ts:21](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/types/http/Charsets.ts#L21)
+[types/http/Charsets.ts:21](https://github.com/Bracketed/jova.js/blob/e717b3441abcb73a8b9967866c142ddf54382394/src/types/http/Charsets.ts#L21)
 
 ***
 
@@ -50,7 +50,7 @@ https://en.wikipedia.org/wiki/ISO/IEC_8859-3
 
 #### Defined in
 
-[types/http/Charsets.ts:27](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/types/http/Charsets.ts#L27)
+[types/http/Charsets.ts:27](https://github.com/Bracketed/jova.js/blob/e717b3441abcb73a8b9967866c142ddf54382394/src/types/http/Charsets.ts#L27)
 
 ***
 
@@ -66,7 +66,7 @@ https://en.wikipedia.org/wiki/ISO/IEC_8859-4
 
 #### Defined in
 
-[types/http/Charsets.ts:33](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/types/http/Charsets.ts#L33)
+[types/http/Charsets.ts:33](https://github.com/Bracketed/jova.js/blob/e717b3441abcb73a8b9967866c142ddf54382394/src/types/http/Charsets.ts#L33)
 
 ***
 
@@ -82,7 +82,7 @@ https://en.wikipedia.org/wiki/ISO/IEC_8859-5
 
 #### Defined in
 
-[types/http/Charsets.ts:39](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/types/http/Charsets.ts#L39)
+[types/http/Charsets.ts:39](https://github.com/Bracketed/jova.js/blob/e717b3441abcb73a8b9967866c142ddf54382394/src/types/http/Charsets.ts#L39)
 
 ***
 
@@ -98,7 +98,7 @@ https://en.wikipedia.org/wiki/ISO/IEC_8859-6
 
 #### Defined in
 
-[types/http/Charsets.ts:45](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/types/http/Charsets.ts#L45)
+[types/http/Charsets.ts:45](https://github.com/Bracketed/jova.js/blob/e717b3441abcb73a8b9967866c142ddf54382394/src/types/http/Charsets.ts#L45)
 
 ***
 
@@ -114,7 +114,7 @@ https://en.wikipedia.org/wiki/ISO/IEC_8859-7
 
 #### Defined in
 
-[types/http/Charsets.ts:51](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/types/http/Charsets.ts#L51)
+[types/http/Charsets.ts:51](https://github.com/Bracketed/jova.js/blob/e717b3441abcb73a8b9967866c142ddf54382394/src/types/http/Charsets.ts#L51)
 
 ***
 
@@ -130,7 +130,7 @@ https://en.wikipedia.org/wiki/ISO/IEC_8859-8
 
 #### Defined in
 
-[types/http/Charsets.ts:57](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/types/http/Charsets.ts#L57)
+[types/http/Charsets.ts:57](https://github.com/Bracketed/jova.js/blob/e717b3441abcb73a8b9967866c142ddf54382394/src/types/http/Charsets.ts#L57)
 
 ***
 
@@ -146,7 +146,7 @@ https://en.wikipedia.org/wiki/ISO/IEC_8859-9
 
 #### Defined in
 
-[types/http/Charsets.ts:63](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/types/http/Charsets.ts#L63)
+[types/http/Charsets.ts:63](https://github.com/Bracketed/jova.js/blob/e717b3441abcb73a8b9967866c142ddf54382394/src/types/http/Charsets.ts#L63)
 
 ***
 
@@ -162,7 +162,7 @@ https://en.wikipedia.org/wiki/ASCII
 
 #### Defined in
 
-[types/http/Charsets.ts:9](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/types/http/Charsets.ts#L9)
+[types/http/Charsets.ts:9](https://github.com/Bracketed/jova.js/blob/e717b3441abcb73a8b9967866c142ddf54382394/src/types/http/Charsets.ts#L9)
 
 ***
 
@@ -178,7 +178,7 @@ https://en.wikipedia.org/wiki/UTF-16
 
 #### Defined in
 
-[types/http/Charsets.ts:75](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/types/http/Charsets.ts#L75)
+[types/http/Charsets.ts:75](https://github.com/Bracketed/jova.js/blob/e717b3441abcb73a8b9967866c142ddf54382394/src/types/http/Charsets.ts#L75)
 
 ***
 
@@ -194,4 +194,4 @@ https://en.wikipedia.org/wiki/UTF-8
 
 #### Defined in
 
-[types/http/Charsets.ts:69](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/types/http/Charsets.ts#L69)
+[types/http/Charsets.ts:69](https://github.com/Bracketed/jova.js/blob/e717b3441abcb73a8b9967866c142ddf54382394/src/types/http/Charsets.ts#L69)

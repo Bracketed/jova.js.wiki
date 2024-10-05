@@ -1,4 +1,4 @@
-[Jova.js by Bracketed Softworks v1.5.0](../wiki/modules) / [types/config/jovaSettingsObject](../wiki/types.config.jovaSettingsObject) / JovaSettings
+[Jova.js by Bracketed Softworks v1.5.5](../wiki/modules) / [types/config/jovaSettingsObject](../wiki/types.config.jovaSettingsObject) / JovaSettings
 
 # Interface: JovaSettings
 
@@ -18,7 +18,7 @@ Allows boolean-based settings only.
 
 #### Defined in
 
-[types/config/jovaSettingsObject.ts:25](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/types/config/jovaSettingsObject.ts#L25)
+[types/config/jovaSettingsObject.ts:25](https://github.com/Bracketed/jova.js/blob/e717b3441abcb73a8b9967866c142ddf54382394/src/types/config/jovaSettingsObject.ts#L25)
 
 ***
 
@@ -32,4 +32,4 @@ Allows boolean-based settings only.
 
 #### Defined in
 
-[types/config/jovaSettingsObject.ts:17](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/types/config/jovaSettingsObject.ts#L17)
+[types/config/jovaSettingsObject.ts:17](https://github.com/Bracketed/jova.js/blob/e717b3441abcb73a8b9967866c142ddf54382394/src/types/config/jovaSettingsObject.ts#L17)

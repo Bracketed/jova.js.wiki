@@ -1,4 +1,4 @@
-[Jova.js by Bracketed Softworks v1.5.0](../wiki/modules) / [types/http/Languages](../wiki/types.http.Languages) / Language
+[Jova.js by Bracketed Softworks v1.5.5](../wiki/modules) / [types/http/Languages](../wiki/types.http.Languages) / Language
 
 # Enumeration: Language
 
@@ -22,7 +22,7 @@ https://en.wikipedia.org/wiki/Arabic_language
 
 #### Defined in
 
-[types/http/Languages.ts:70](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/types/http/Languages.ts#L70)
+[types/http/Languages.ts:70](https://github.com/Bracketed/jova.js/blob/e717b3441abcb73a8b9967866c142ddf54382394/src/types/http/Languages.ts#L70)
 
 ***
 
@@ -38,7 +38,7 @@ https://en.wikipedia.org/wiki/German_language
 
 #### Defined in
 
-[types/http/Languages.ts:28](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/types/http/Languages.ts#L28)
+[types/http/Languages.ts:28](https://github.com/Bracketed/jova.js/blob/e717b3441abcb73a8b9967866c142ddf54382394/src/types/http/Languages.ts#L28)
 
 ***
 
@@ -54,7 +54,7 @@ https://en.wikipedia.org/wiki/English_language
 
 #### Defined in
 
-[types/http/Languages.ts:10](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/types/http/Languages.ts#L10)
+[types/http/Languages.ts:10](https://github.com/Bracketed/jova.js/blob/e717b3441abcb73a8b9967866c142ddf54382394/src/types/http/Languages.ts#L10)
 
 ***
 
@@ -70,7 +70,7 @@ https://en.wikipedia.org/wiki/Spanish_language
 
 #### Defined in
 
-[types/http/Languages.ts:22](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/types/http/Languages.ts#L22)
+[types/http/Languages.ts:22](https://github.com/Bracketed/jova.js/blob/e717b3441abcb73a8b9967866c142ddf54382394/src/types/http/Languages.ts#L22)
 
 ***
 
@@ -86,7 +86,7 @@ https://en.wikipedia.org/wiki/French_language
 
 #### Defined in
 
-[types/http/Languages.ts:16](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/types/http/Languages.ts#L16)
+[types/http/Languages.ts:16](https://github.com/Bracketed/jova.js/blob/e717b3441abcb73a8b9967866c142ddf54382394/src/types/http/Languages.ts#L16)
 
 ***
 
@@ -102,7 +102,7 @@ https://en.wikipedia.org/wiki/Hindi
 
 #### Defined in
 
-[types/http/Languages.ts:76](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/types/http/Languages.ts#L76)
+[types/http/Languages.ts:76](https://github.com/Bracketed/jova.js/blob/e717b3441abcb73a8b9967866c142ddf54382394/src/types/http/Languages.ts#L76)
 
 ***
 
@@ -118,7 +118,7 @@ https://en.wikipedia.org/wiki/Italian_language
 
 #### Defined in
 
-[types/http/Languages.ts:82](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/types/http/Languages.ts#L82)
+[types/http/Languages.ts:82](https://github.com/Bracketed/jova.js/blob/e717b3441abcb73a8b9967866c142ddf54382394/src/types/http/Languages.ts#L82)
 
 ***
 
@@ -134,7 +134,7 @@ https://en.wikipedia.org/wiki/Japanese_language
 
 #### Defined in
 
-[types/http/Languages.ts:46](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/types/http/Languages.ts#L46)
+[types/http/Languages.ts:46](https://github.com/Bracketed/jova.js/blob/e717b3441abcb73a8b9967866c142ddf54382394/src/types/http/Languages.ts#L46)
 
 ***
 
@@ -150,7 +150,7 @@ https://en.wikipedia.org/wiki/Korean_language
 
 #### Defined in
 
-[types/http/Languages.ts:88](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/types/http/Languages.ts#L88)
+[types/http/Languages.ts:88](https://github.com/Bracketed/jova.js/blob/e717b3441abcb73a8b9967866c142ddf54382394/src/types/http/Languages.ts#L88)
 
 ***
 
@@ -166,7 +166,7 @@ https://en.wikipedia.org/wiki/Portuguese_language
 
 #### Defined in
 
-[types/http/Languages.ts:58](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/types/http/Languages.ts#L58)
+[types/http/Languages.ts:58](https://github.com/Bracketed/jova.js/blob/e717b3441abcb73a8b9967866c142ddf54382394/src/types/http/Languages.ts#L58)
 
 ***
 
@@ -182,7 +182,7 @@ https://en.wikipedia.org/wiki/Portuguese_language
 
 #### Defined in
 
-[types/http/Languages.ts:64](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/types/http/Languages.ts#L64)
+[types/http/Languages.ts:64](https://github.com/Bracketed/jova.js/blob/e717b3441abcb73a8b9967866c142ddf54382394/src/types/http/Languages.ts#L64)
 
 ***
 
@@ -198,7 +198,7 @@ https://en.wikipedia.org/wiki/Russian_language
 
 #### Defined in
 
-[types/http/Languages.ts:52](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/types/http/Languages.ts#L52)
+[types/http/Languages.ts:52](https://github.com/Bracketed/jova.js/blob/e717b3441abcb73a8b9967866c142ddf54382394/src/types/http/Languages.ts#L52)
 
 ***
 
@@ -214,7 +214,7 @@ https://en.wikipedia.org/wiki/Chinese_language
 
 #### Defined in
 
-[types/http/Languages.ts:34](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/types/http/Languages.ts#L34)
+[types/http/Languages.ts:34](https://github.com/Bracketed/jova.js/blob/e717b3441abcb73a8b9967866c142ddf54382394/src/types/http/Languages.ts#L34)
 
 ***
 
@@ -230,4 +230,4 @@ https://en.wikipedia.org/wiki/Chinese_language
 
 #### Defined in
 
-[types/http/Languages.ts:40](https://github.com/Bracketed/jova.js/blob/e32f537f18adb464e8b2f8c1d7b028e0b4691e48/src/types/http/Languages.ts#L40)
+[types/http/Languages.ts:40](https://github.com/Bracketed/jova.js/blob/e717b3441abcb73a8b9967866c142ddf54382394/src/types/http/Languages.ts#L40)

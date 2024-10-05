@@ -1,4 +1,4 @@
-[Jova.js by Bracketed Softworks v1.5.0](../wiki/modules) / types
+[Jova.js by Bracketed Softworks v1.5.5](../wiki/modules) / types
 
 # types
 
@@ -6,25 +6,31 @@
 
 ### Classes
 
-- [ApplicationListener](../wiki/types.Class.ApplicationListener)
-- [ApplicationMiddleware](../wiki/types.Class.ApplicationMiddleware)
 - [ApplicationRegistry](../wiki/types.Class.ApplicationRegistry)
-- [ApplicationRoute](../wiki/types.Class.ApplicationRoute)
-- [EventController](../wiki/types.Class.EventController)
-- [MiddlewareController](../wiki/types.Class.MiddlewareController)
-- [RouteController](../wiki/types.Class.RouteController)
-
-### Type Aliases
-
-- [EventHandler](../wiki/types.TypeAlias.EventHandler)
-- [MiddlewareHandler](../wiki/types.TypeAlias.MiddlewareHandler)
-- [RouteHandler](../wiki/types.TypeAlias.RouteHandler)
 
 ## References
 
 ### ApplicationEvent
 
 Re-exports [ApplicationEvent](../wiki/types.jova.Events.Enumeration.ApplicationEvent)
+
+***
+
+### ApplicationListener
+
+Re-exports [ApplicationListener](../wiki/types.registry.Events.AppEventType.Class.ApplicationListener)
+
+***
+
+### ApplicationMiddleware
+
+Re-exports [ApplicationMiddleware](../wiki/types.registry.Middlewares.AppMiddlewareType.Class.ApplicationMiddleware)
+
+***
+
+### ApplicationRoute
+
+Re-exports [ApplicationRoute](../wiki/types.registry.Routes.AppRouteType.Class.ApplicationRoute)
 
 ***
 
@@ -40,6 +46,30 @@ Re-exports [ContentType](../wiki/types.http.ContentTypes.Enumeration.ContentType
 
 ***
 
+### CorsOptions
+
+Re-exports [CorsOptions](../wiki/types.cors.Options.Interface.CorsOptions)
+
+***
+
+### CorsOptionsDelegate
+
+Re-exports [CorsOptionsDelegate](../wiki/types.cors.OptionsDelegate.TypeAlias.CorsOptionsDelegate)
+
+***
+
+### CorsRequest
+
+Re-exports [CorsRequest](../wiki/types.cors.Request.Interface.CorsRequest)
+
+***
+
+### CustomOrigin
+
+Re-exports [CustomOrigin](../wiki/types.cors.CustomOrigin.TypeAlias.CustomOrigin)
+
+***
+
 ### DownloadOptions
 
 Re-exports [DownloadOptions](../wiki/types.express.DownloadOptions.Interface.DownloadOptions)
@@ -52,9 +82,21 @@ Re-exports [Encoder](../wiki/types.http.Encoders.Enumeration.Encoder)
 
 ***
 
+### EventController
+
+Re-exports [EventController](../wiki/types.registry.Events.BaseEventType.Class.EventController)
+
+***
+
+### EventHandler
+
+Re-exports [EventHandler](../wiki/types.registry.Events.EventHandlerType.TypeAlias.EventHandler)
+
+***
+
 ### EventListenerOptions
 
-Re-exports [EventListenerOptions](../wiki/types.registry.EventListenerOptions.Interface.EventListenerOptions)
+Re-exports [EventListenerOptions](../wiki/types.registry.Events.EventListenerOptions.Interface.EventListenerOptions)
 
 ***
 
@@ -112,9 +154,21 @@ Re-exports [Methods](../wiki/types.http.RequestMethods.Enumeration.Methods)
 
 ***
 
+### MiddlewareController
+
+Re-exports [MiddlewareController](../wiki/types.registry.Middlewares.BaseMiddlewareType.Class.MiddlewareController)
+
+***
+
+### MiddlewareHandler
+
+Re-exports [MiddlewareHandler](../wiki/types.registry.Middlewares.MiddlewareHandlerType.TypeAlias.MiddlewareHandler)
+
+***
+
 ### MiddlewareOptions
 
-Re-exports [MiddlewareOptions](../wiki/types.registry.MiddlewareOptions.Interface.MiddlewareOptions)
+Re-exports [MiddlewareOptions](../wiki/types.registry.Middlewares.MiddlewareOptions.Interface.MiddlewareOptions)
 
 ***
 
@@ -130,6 +184,18 @@ Re-exports [RatelimitDatabaseConfig](../wiki/types.config.rateLimitDatabaseOptio
 
 ***
 
+### RouteController
+
+Re-exports [RouteController](../wiki/types.registry.Routes.BaseRouteType.Class.RouteController)
+
+***
+
+### RouteHandler
+
+Re-exports [RouteHandler](../wiki/types.registry.Routes.RouteHandlerType.TypeAlias.RouteHandler)
+
+***
+
 ### SendFileOptions
 
 Re-exports [SendFileOptions](../wiki/types.express.FileOptions.Interface.SendFileOptions)
@@ -139,3 +205,9 @@ Re-exports [SendFileOptions](../wiki/types.express.FileOptions.Interface.SendFil
 ### SendOptions
 
 Re-exports [SendOptions](../wiki/types.express.SendOptions.Interface.SendOptions)
+
+***
+
+### StaticOrigin
+
+Re-exports [StaticOrigin](../wiki/types.cors.StaticOrigin.TypeAlias.StaticOrigin)
